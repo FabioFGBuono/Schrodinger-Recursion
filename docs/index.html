@@ -1,0 +1,1679 @@
+<!DOCTYPE html>
+<html lang="it" class="theme-github">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schrodinger-Recursion</title>
+
+    <!-- tema GitHub -->
+    <style id="css-github">
+/**
+ * Minified by jsDelivr using clean-css v5.3.3.
+ * Original file: /npm/github-markdown-css@5.5.1/github-markdown-dark.css
+ *
+ * Do NOT use SRI with dynamically generated files! More information: https://www.jsdelivr.com/using-sri-with-dynamic-files
+ */
+html.theme-github .markdown-body {color-scheme:dark;-ms-text-size-adjust:100%;-webkit-text-size-adjust:100%;margin:0;color:#e6edf3;background-color:#0d1117;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji";font-size:16px;line-height:1.5;word-wrap:break-word}
+html.theme-github .markdown-body .octicon {display:inline-block;fill:currentColor;vertical-align:text-bottom}
+html.theme-github .markdown-body h1:hover .anchor .octicon-link:before,
+html.theme-github .markdown-body h2:hover .anchor .octicon-link:before,
+html.theme-github .markdown-body h3:hover .anchor .octicon-link:before,
+html.theme-github .markdown-body h4:hover .anchor .octicon-link:before,
+html.theme-github .markdown-body h5:hover .anchor .octicon-link:before,
+html.theme-github .markdown-body h6:hover .anchor .octicon-link:before {width:16px;height:16px;content:' ';display:inline-block;background-color:currentColor;-webkit-mask-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' version='1.1' aria-hidden='true'><path fill-rule='evenodd' d='M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z'></path></svg>");mask-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' version='1.1' aria-hidden='true'><path fill-rule='evenodd' d='M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z'></path></svg>")}
+html.theme-github .markdown-body details,
+html.theme-github .markdown-body figcaption,
+html.theme-github .markdown-body figure {display:block}
+html.theme-github .markdown-body summary {display:list-item}
+html.theme-github .markdown-body [hidden] {display:none!important}
+html.theme-github .markdown-body a {background-color:transparent;color:#2f81f7;text-decoration:none}
+html.theme-github .markdown-body abbr[title] {border-bottom:none;-webkit-text-decoration:underline dotted;text-decoration:underline dotted}
+html.theme-github .markdown-body b,
+html.theme-github .markdown-body strong {font-weight:600}
+html.theme-github .markdown-body dfn {font-style:italic}
+html.theme-github .markdown-body h1 {margin:.67em 0;font-weight:600;padding-bottom:.3em;font-size:2em;border-bottom:1px solid #21262d}
+html.theme-github .markdown-body mark {background-color:rgba(187,128,9,.15);color:#e6edf3}
+html.theme-github .markdown-body small {font-size:90%}
+html.theme-github .markdown-body sub,
+html.theme-github .markdown-body sup {font-size:75%;line-height:0;position:relative;vertical-align:baseline}
+html.theme-github .markdown-body sub {bottom:-.25em}
+html.theme-github .markdown-body sup {top:-.5em}
+html.theme-github .markdown-body img {border-style:none;max-width:100%;box-sizing:content-box;background-color:#0d1117}
+html.theme-github .markdown-body code,
+html.theme-github .markdown-body kbd,
+html.theme-github .markdown-body pre,
+html.theme-github .markdown-body samp {font-family:monospace;font-size:1em}
+html.theme-github .markdown-body figure {margin:1em 40px}
+html.theme-github .markdown-body hr {box-sizing:content-box;overflow:hidden;background:0 0;border-bottom:1px solid #21262d;height:.25em;padding:0;margin:24px 0;background-color:#30363d;border:0}
+html.theme-github .markdown-body input {font:inherit;margin:0;overflow:visible;font-family:inherit;font-size:inherit;line-height:inherit}
+html.theme-github .markdown-body [type=button],
+html.theme-github .markdown-body [type=reset],
+html.theme-github .markdown-body [type=submit] {-webkit-appearance:button;appearance:button}
+html.theme-github .markdown-body [type=checkbox],
+html.theme-github .markdown-body [type=radio] {box-sizing:border-box;padding:0}
+html.theme-github .markdown-body [type=number]::-webkit-inner-spin-button,
+html.theme-github .markdown-body [type=number]::-webkit-outer-spin-button {height:auto}
+html.theme-github .markdown-body [type=search]::-webkit-search-cancel-button,
+html.theme-github .markdown-body [type=search]::-webkit-search-decoration {-webkit-appearance:none;appearance:none}
+html.theme-github .markdown-body ::-webkit-input-placeholder {color:inherit;opacity:.54}
+html.theme-github .markdown-body ::-webkit-file-upload-button {-webkit-appearance:button;appearance:button;font:inherit}
+html.theme-github .markdown-body a:hover {text-decoration:underline}
+html.theme-github .markdown-body ::placeholder {color:#6e7681;opacity:1}
+html.theme-github .markdown-body hr::before {display:table;content:""}
+html.theme-github .markdown-body hr::after {display:table;clear:both;content:""}
+html.theme-github .markdown-body table {border-spacing:0;border-collapse:collapse;display:block;width:max-content;max-width:100%;overflow:auto}
+html.theme-github .markdown-body td,
+html.theme-github .markdown-body th {padding:0}
+html.theme-github .markdown-body details summary {cursor:pointer}
+html.theme-github .markdown-body details:not([open])>:not(summary) {display:none!important}
+html.theme-github .markdown-body [role=button]:focus,
+html.theme-github .markdown-body a:focus,
+html.theme-github .markdown-body input[type=checkbox]:focus,
+html.theme-github .markdown-body input[type=radio]:focus {outline:2px solid #2f81f7;outline-offset:-2px;box-shadow:none}
+html.theme-github .markdown-body [role=button]:focus:not(:focus-visible),
+html.theme-github .markdown-body a:focus:not(:focus-visible),
+html.theme-github .markdown-body input[type=checkbox]:focus:not(:focus-visible),
+html.theme-github .markdown-body input[type=radio]:focus:not(:focus-visible) {outline:solid 1px transparent}
+html.theme-github .markdown-body [role=button]:focus-visible,
+html.theme-github .markdown-body a:focus-visible,
+html.theme-github .markdown-body input[type=checkbox]:focus-visible,
+html.theme-github .markdown-body input[type=radio]:focus-visible {outline:2px solid #2f81f7;outline-offset:-2px;box-shadow:none}
+html.theme-github .markdown-body a:not([class]):focus,
+html.theme-github .markdown-body a:not([class]):focus-visible,
+html.theme-github .markdown-body input[type=checkbox]:focus,
+html.theme-github .markdown-body input[type=checkbox]:focus-visible,
+html.theme-github .markdown-body input[type=radio]:focus,
+html.theme-github .markdown-body input[type=radio]:focus-visible {outline-offset:0}
+html.theme-github .markdown-body kbd {display:inline-block;padding:3px 5px;font:11px ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace;line-height:10px;color:#e6edf3;vertical-align:middle;background-color:#161b22;border:solid 1px rgba(110,118,129,.4);border-bottom-color:rgba(110,118,129,.4);border-radius:6px;box-shadow:inset 0 -1px 0 rgba(110,118,129,.4)}
+html.theme-github .markdown-body h1,
+html.theme-github .markdown-body h2,
+html.theme-github .markdown-body h3,
+html.theme-github .markdown-body h4,
+html.theme-github .markdown-body h5,
+html.theme-github .markdown-body h6 {margin-top:24px;margin-bottom:16px;font-weight:600;line-height:1.25}
+html.theme-github .markdown-body h2 {font-weight:600;padding-bottom:.3em;font-size:1.5em;border-bottom:1px solid #21262d}
+html.theme-github .markdown-body h3 {font-weight:600;font-size:1.25em}
+html.theme-github .markdown-body h4 {font-weight:600;font-size:1em}
+html.theme-github .markdown-body h5 {font-weight:600;font-size:.875em}
+html.theme-github .markdown-body h6 {font-weight:600;font-size:.85em;color:#848d97}
+html.theme-github .markdown-body p {margin-top:0;margin-bottom:10px}
+html.theme-github .markdown-body blockquote {margin:0;padding:0 1em;color:#848d97;border-left:.25em solid #30363d}
+html.theme-github .markdown-body ol,
+html.theme-github .markdown-body ul {margin-top:0;margin-bottom:0;padding-left:2em}
+html.theme-github .markdown-body ol ol,
+html.theme-github .markdown-body ul ol {list-style-type:lower-roman}
+html.theme-github .markdown-body ol ol ol,
+html.theme-github .markdown-body ol ul ol,
+html.theme-github .markdown-body ul ol ol,
+html.theme-github .markdown-body ul ul ol {list-style-type:lower-alpha}
+html.theme-github .markdown-body dd {margin-left:0}
+html.theme-github .markdown-body code,
+html.theme-github .markdown-body samp,
+html.theme-github .markdown-body tt {font-family:ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace;font-size:12px}
+html.theme-github .markdown-body pre {margin-top:0;margin-bottom:0;font-family:ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,Liberation Mono,monospace;font-size:12px;word-wrap:normal}
+html.theme-github .markdown-body .octicon {display:inline-block;overflow:visible!important;vertical-align:text-bottom;fill:currentColor}
+html.theme-github .markdown-body input::-webkit-inner-spin-button,
+html.theme-github .markdown-body input::-webkit-outer-spin-button {margin:0;-webkit-appearance:none;appearance:none}
+html.theme-github .markdown-body .mr-2 {margin-right:8px!important}
+html.theme-github .markdown-body::before {display:table;content:""}
+html.theme-github .markdown-body::after {display:table;clear:both;content:""}
+html.theme-github .markdown-body>:first-child {margin-top:0!important}
+html.theme-github .markdown-body>:last-child {margin-bottom:0!important}
+html.theme-github .markdown-body a:not([href]) {color:inherit;text-decoration:none}
+html.theme-github .markdown-body .absent {color:#f85149}
+html.theme-github .markdown-body .anchor {float:left;padding-right:4px;margin-left:-20px;line-height:1}
+html.theme-github .markdown-body .anchor:focus {outline:0}
+html.theme-github .markdown-body blockquote,
+html.theme-github .markdown-body details,
+html.theme-github .markdown-body dl,
+html.theme-github .markdown-body ol,
+html.theme-github .markdown-body p,
+html.theme-github .markdown-body pre,
+html.theme-github .markdown-body table,
+html.theme-github .markdown-body ul {margin-top:0;margin-bottom:16px}
+html.theme-github .markdown-body blockquote>:first-child {margin-top:0}
+html.theme-github .markdown-body blockquote>:last-child {margin-bottom:0}
+html.theme-github .markdown-body h1 .octicon-link,
+html.theme-github .markdown-body h2 .octicon-link,
+html.theme-github .markdown-body h3 .octicon-link,
+html.theme-github .markdown-body h4 .octicon-link,
+html.theme-github .markdown-body h5 .octicon-link,
+html.theme-github .markdown-body h6 .octicon-link {color:#e6edf3;vertical-align:middle;visibility:hidden}
+html.theme-github .markdown-body h1:hover .anchor,
+html.theme-github .markdown-body h2:hover .anchor,
+html.theme-github .markdown-body h3:hover .anchor,
+html.theme-github .markdown-body h4:hover .anchor,
+html.theme-github .markdown-body h5:hover .anchor,
+html.theme-github .markdown-body h6:hover .anchor {text-decoration:none}
+html.theme-github .markdown-body h1:hover .anchor .octicon-link,
+html.theme-github .markdown-body h2:hover .anchor .octicon-link,
+html.theme-github .markdown-body h3:hover .anchor .octicon-link,
+html.theme-github .markdown-body h4:hover .anchor .octicon-link,
+html.theme-github .markdown-body h5:hover .anchor .octicon-link,
+html.theme-github .markdown-body h6:hover .anchor .octicon-link {visibility:visible}
+html.theme-github .markdown-body h1 code,
+html.theme-github .markdown-body h1 tt,
+html.theme-github .markdown-body h2 code,
+html.theme-github .markdown-body h2 tt,
+html.theme-github .markdown-body h3 code,
+html.theme-github .markdown-body h3 tt,
+html.theme-github .markdown-body h4 code,
+html.theme-github .markdown-body h4 tt,
+html.theme-github .markdown-body h5 code,
+html.theme-github .markdown-body h5 tt,
+html.theme-github .markdown-body h6 code,
+html.theme-github .markdown-body h6 tt {padding:0 .2em;font-size:inherit}
+html.theme-github .markdown-body summary h1,
+html.theme-github .markdown-body summary h2,
+html.theme-github .markdown-body summary h3,
+html.theme-github .markdown-body summary h4,
+html.theme-github .markdown-body summary h5,
+html.theme-github .markdown-body summary h6 {display:inline-block}
+html.theme-github .markdown-body summary h1 .anchor,
+html.theme-github .markdown-body summary h2 .anchor,
+html.theme-github .markdown-body summary h3 .anchor,
+html.theme-github .markdown-body summary h4 .anchor,
+html.theme-github .markdown-body summary h5 .anchor,
+html.theme-github .markdown-body summary h6 .anchor {margin-left:-40px}
+html.theme-github .markdown-body summary h1,
+html.theme-github .markdown-body summary h2 {padding-bottom:0;border-bottom:0}
+html.theme-github .markdown-body ol.no-list,
+html.theme-github .markdown-body ul.no-list {padding:0;list-style-type:none}
+html.theme-github .markdown-body ol[type="a s"] {list-style-type:lower-alpha}
+html.theme-github .markdown-body ol[type="A s"] {list-style-type:upper-alpha}
+html.theme-github .markdown-body ol[type="i s"] {list-style-type:lower-roman}
+html.theme-github .markdown-body ol[type="I s"] {list-style-type:upper-roman}
+html.theme-github .markdown-body ol[type="1"] {list-style-type:decimal}
+html.theme-github .markdown-body div>ol:not([type]) {list-style-type:decimal}
+html.theme-github .markdown-body ol ol,
+html.theme-github .markdown-body ol ul,
+html.theme-github .markdown-body ul ol,
+html.theme-github .markdown-body ul ul {margin-top:0;margin-bottom:0}
+html.theme-github .markdown-body li>p {margin-top:16px}
+html.theme-github .markdown-body li+li {margin-top:.25em}
+html.theme-github .markdown-body dl {padding:0}
+html.theme-github .markdown-body dl dt {padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:600}
+html.theme-github .markdown-body dl dd {padding:0 16px;margin-bottom:16px}
+html.theme-github .markdown-body table th {font-weight:600}
+html.theme-github .markdown-body table td,
+html.theme-github .markdown-body table th {padding:6px 13px;border:1px solid #30363d}
+html.theme-github .markdown-body table td>:last-child {margin-bottom:0}
+html.theme-github .markdown-body table tr {background-color:#0d1117;border-top:1px solid #21262d}
+html.theme-github .markdown-body table tr:nth-child(2n) {background-color:#161b22}
+html.theme-github .markdown-body table img {background-color:transparent}
+html.theme-github .markdown-body img[align=right] {padding-left:20px}
+html.theme-github .markdown-body img[align=left] {padding-right:20px}
+html.theme-github .markdown-body .emoji {max-width:none;vertical-align:text-top;background-color:transparent}
+html.theme-github .markdown-body span.frame {display:block;overflow:hidden}
+html.theme-github .markdown-body span.frame>span {display:block;float:left;width:auto;padding:7px;margin:13px 0 0;overflow:hidden;border:1px solid #30363d}
+html.theme-github .markdown-body span.frame span img {display:block;float:left}
+html.theme-github .markdown-body span.frame span span {display:block;padding:5px 0 0;clear:both;color:#e6edf3}
+html.theme-github .markdown-body span.align-center {display:block;overflow:hidden;clear:both}
+html.theme-github .markdown-body span.align-center>span {display:block;margin:13px auto 0;overflow:hidden;text-align:center}
+html.theme-github .markdown-body span.align-center span img {margin:0 auto;text-align:center}
+html.theme-github .markdown-body span.align-right {display:block;overflow:hidden;clear:both}
+html.theme-github .markdown-body span.align-right>span {display:block;margin:13px 0 0;overflow:hidden;text-align:right}
+html.theme-github .markdown-body span.align-right span img {margin:0;text-align:right}
+html.theme-github .markdown-body span.float-left {display:block;float:left;margin-right:13px;overflow:hidden}
+html.theme-github .markdown-body span.float-left span {margin:13px 0 0}
+html.theme-github .markdown-body span.float-right {display:block;float:right;margin-left:13px;overflow:hidden}
+html.theme-github .markdown-body span.float-right>span {display:block;margin:13px auto 0;overflow:hidden;text-align:right}
+html.theme-github .markdown-body code,
+html.theme-github .markdown-body tt {padding:.2em .4em;margin:0;font-size:85%;white-space:break-spaces;background-color:rgba(110,118,129,.4);border-radius:6px}
+html.theme-github .markdown-body code br,
+html.theme-github .markdown-body tt br {display:none}
+html.theme-github .markdown-body del code {text-decoration:inherit}
+html.theme-github .markdown-body samp {font-size:85%}
+html.theme-github .markdown-body pre code {font-size:100%}
+html.theme-github .markdown-body pre>code {padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}
+html.theme-github .markdown-body .highlight {margin-bottom:16px}
+html.theme-github .markdown-body .highlight pre {margin-bottom:0;word-break:normal}
+html.theme-github .markdown-body .highlight pre,
+html.theme-github .markdown-body pre {padding:16px;overflow:auto;font-size:85%;line-height:1.45;color:#e6edf3;background-color:#161b22;border-radius:6px}
+html.theme-github .markdown-body pre code,
+html.theme-github .markdown-body pre tt {display:inline;max-width:auto;padding:0;margin:0;overflow:visible;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}
+html.theme-github .markdown-body .csv-data td,
+html.theme-github .markdown-body .csv-data th {padding:5px;overflow:hidden;font-size:12px;line-height:1;text-align:left;white-space:nowrap}
+html.theme-github .markdown-body .csv-data .blob-num {padding:10px 8px 9px;text-align:right;background:#0d1117;border:0}
+html.theme-github .markdown-body .csv-data tr {border-top:0}
+html.theme-github .markdown-body .csv-data th {font-weight:600;background:#161b22;border-top:0}
+html.theme-github .markdown-body [data-footnote-ref]::before {content:"["}
+html.theme-github .markdown-body [data-footnote-ref]::after {content:"]"}
+html.theme-github .markdown-body .footnotes {font-size:12px;color:#848d97;border-top:1px solid #30363d}
+html.theme-github .markdown-body .footnotes ol {padding-left:16px}
+html.theme-github .markdown-body .footnotes ol ul {display:inline-block;padding-left:16px;margin-top:16px}
+html.theme-github .markdown-body .footnotes li {position:relative}
+html.theme-github .markdown-body .footnotes li:target::before {position:absolute;top:-8px;right:-8px;bottom:-8px;left:-24px;pointer-events:none;content:"";border:2px solid #1f6feb;border-radius:6px}
+html.theme-github .markdown-body .footnotes li:target {color:#e6edf3}
+html.theme-github .markdown-body .footnotes .data-footnote-backref g-emoji {font-family:monospace}
+html.theme-github .markdown-body .pl-c {color:#8b949e}
+html.theme-github .markdown-body .pl-c1,
+html.theme-github .markdown-body .pl-s .pl-v {color:#79c0ff}
+html.theme-github .markdown-body .pl-e,
+html.theme-github .markdown-body .pl-en {color:#d2a8ff}
+html.theme-github .markdown-body .pl-s .pl-s1,
+html.theme-github .markdown-body .pl-smi {color:#c9d1d9}
+html.theme-github .markdown-body .pl-ent {color:#7ee787}
+html.theme-github .markdown-body .pl-k {color:#ff7b72}
+html.theme-github .markdown-body .pl-pds,
+html.theme-github .markdown-body .pl-s,
+html.theme-github .markdown-body .pl-s .pl-pse .pl-s1,
+html.theme-github .markdown-body .pl-sr,
+html.theme-github .markdown-body .pl-sr .pl-cce,
+html.theme-github .markdown-body .pl-sr .pl-sra,
+html.theme-github .markdown-body .pl-sr .pl-sre {color:#a5d6ff}
+html.theme-github .markdown-body .pl-smw,
+html.theme-github .markdown-body .pl-v {color:#ffa657}
+html.theme-github .markdown-body .pl-bu {color:#f85149}
+html.theme-github .markdown-body .pl-ii {color:#f0f6fc;background-color:#8e1519}
+html.theme-github .markdown-body .pl-c2 {color:#f0f6fc;background-color:#b62324}
+html.theme-github .markdown-body .pl-sr .pl-cce {font-weight:700;color:#7ee787}
+html.theme-github .markdown-body .pl-ml {color:#f2cc60}
+html.theme-github .markdown-body .pl-mh,
+html.theme-github .markdown-body .pl-mh .pl-en,
+html.theme-github .markdown-body .pl-ms {font-weight:700;color:#1f6feb}
+html.theme-github .markdown-body .pl-mi {font-style:italic;color:#c9d1d9}
+html.theme-github .markdown-body .pl-mb {font-weight:700;color:#c9d1d9}
+html.theme-github .markdown-body .pl-md {color:#ffdcd7;background-color:#67060c}
+html.theme-github .markdown-body .pl-mi1 {color:#aff5b4;background-color:#033a16}
+html.theme-github .markdown-body .pl-mc {color:#ffdfb6;background-color:#5a1e02}
+html.theme-github .markdown-body .pl-mi2 {color:#c9d1d9;background-color:#1158c7}
+html.theme-github .markdown-body .pl-mdr {font-weight:700;color:#d2a8ff}
+html.theme-github .markdown-body .pl-ba {color:#8b949e}
+html.theme-github .markdown-body .pl-sg {color:#484f58}
+html.theme-github .markdown-body .pl-corl {text-decoration:underline;color:#a5d6ff}
+html.theme-github .markdown-body g-emoji {display:inline-block;min-width:1ch;font-family:"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";font-size:1em;font-style:normal!important;font-weight:400;line-height:1;vertical-align:-.075em}
+html.theme-github .markdown-body g-emoji img {width:1em;height:1em}
+html.theme-github .markdown-body .task-list-item {list-style-type:none}
+html.theme-github .markdown-body .task-list-item label {font-weight:400}
+html.theme-github .markdown-body .task-list-item.enabled label {cursor:pointer}
+html.theme-github .markdown-body .task-list-item+.task-list-item {margin-top:4px}
+html.theme-github .markdown-body .task-list-item .handle {display:none}
+html.theme-github .markdown-body .task-list-item-checkbox {margin:0 .2em .25em -1.4em;vertical-align:middle}
+html.theme-github .markdown-body .contains-task-list:dir(rtl) .task-list-item-checkbox {margin:0 -1.6em .25em .2em}
+html.theme-github .markdown-body .contains-task-list {position:relative}
+html.theme-github .markdown-body .contains-task-list:focus-within .task-list-item-convert-container,
+html.theme-github .markdown-body .contains-task-list:hover .task-list-item-convert-container {display:block;width:auto;height:24px;overflow:visible;clip:auto}
+html.theme-github .markdown-body ::-webkit-calendar-picker-indicator {filter:invert(50%)}
+html.theme-github .markdown-body .markdown-alert {padding:8px 16px;margin-bottom:16px;color:inherit;border-left:.25em solid #30363d}
+html.theme-github .markdown-body .markdown-alert>:first-child {margin-top:0}
+html.theme-github .markdown-body .markdown-alert>:last-child {margin-bottom:0}
+html.theme-github .markdown-body .markdown-alert .markdown-alert-title {display:flex;font-weight:500;align-items:center;line-height:1}
+html.theme-github .markdown-body .markdown-alert.markdown-alert-note {border-left-color:#1f6feb}
+html.theme-github .markdown-body .markdown-alert.markdown-alert-note .markdown-alert-title {color:#2f81f7}
+html.theme-github .markdown-body .markdown-alert.markdown-alert-important {border-left-color:#8957e5}
+html.theme-github .markdown-body .markdown-alert.markdown-alert-important .markdown-alert-title {color:#a371f7}
+html.theme-github .markdown-body .markdown-alert.markdown-alert-warning {border-left-color:#9e6a03}
+html.theme-github .markdown-body .markdown-alert.markdown-alert-warning .markdown-alert-title {color:#d29922}
+html.theme-github .markdown-body .markdown-alert.markdown-alert-tip {border-left-color:#238636}
+html.theme-github .markdown-body .markdown-alert.markdown-alert-tip .markdown-alert-title {color:#3fb950}
+html.theme-github .markdown-body .markdown-alert.markdown-alert-caution {border-left-color:#da3633}
+html.theme-github .markdown-body .markdown-alert.markdown-alert-caution .markdown-alert-title {color:#f85149}
+
+/*# sourceMappingURL=/sm/6363502be14987472cbedf7d05639ef708ff569c1427348acf1bb6ea28139101.map */
+
+        html.theme-github body { background:#0d1117; color:#c9d1d9; padding:32px 16px; }
+
+        html.theme-github .page-wrap { max-width:960px; margin:0 auto; }
+
+        html.theme-github .repo-header { border-bottom:1px solid #30363d; padding-bottom:24px; margin-bottom:32px; }
+
+        html.theme-github .repo-header h1 { font-size:1.8em; margin:0 0 8px; }
+
+        html.theme-github .repo-header h1 a { color:#58a6ff; text-decoration:none; }
+
+        html.theme-github .repo-header h1 a:hover { text-decoration:underline; }
+
+        html.theme-github .repo-header p { color:#8b949e; margin:4px 0; }
+
+        html.theme-github .repo-meta { font-size:.9em; color:#8b949e; margin-top:8px; }
+
+        html.theme-github .markdown-body img { max-width:100%; height:auto; border-radius:6px; }
+
+        html.theme-github .markdown-body p img { display:inline; vertical-align:middle; margin:0 2px; }
+
+        html.theme-github .badges {
+            display:flex; flex-direction:row; flex-wrap:wrap;
+            align-items:center; justify-content:flex-start;
+            gap:6px; margin:12px 0;
+        }
+
+        html.theme-github .markdown-body .badges img,
+html.theme-github .badges img {
+            height:22px; width:auto; display:inline-block !important;
+            vertical-align:middle; margin:0; border-radius:2px;
+        }
+
+        html.theme-github .file-list { background:#161b22; border:1px solid #30363d; border-radius:6px;
+            padding:16px; margin:24px 0; }
+
+        html.theme-github .file-list h3 { margin:0 0 12px; }
+
+        html.theme-github .file-list ul { list-style:none; padding:0; margin:0; }
+
+        html.theme-github .file-list li { padding:6px 0; border-bottom:1px solid #21262d; font-size:.95em; }
+
+        html.theme-github .file-list li:last-child { border-bottom:none; }
+
+        html.theme-github .file-icon { margin-right:6px; }
+
+        html.theme-github input[type="checkbox"] { margin-right:6px; accent-color:#238636; }
+
+        html.theme-github a[href$=".pdf"]::after { content:" 📕"; font-size:.8em; }
+
+        html.theme-github #hero-avatar { display:none; }
+
+        html.theme-github footer { color:#8b949e; font-size:.85em; margin-top:48px;
+            padding-top:16px; border-top:1px solid #21262d; text-align:center; }
+
+        
+    </style>
+
+    <!-- tema Custom -->
+    <style id="css-custom">
+
+        html.theme-custom {
+            --bg:#0a0e27; --bg-secondary:#111d3d; --fg:#f0f4ff;
+            --fg-secondary:#b8c5d6; --muted:#7a8fa3; --accent:#6eb3ff;
+            --accent-dark:#4a9eff; --border:#1e2d47;
+            --success:#4ade80; --warning:#fbbf24;
+        }
+
+        *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+        html.theme-custom body {
+            font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
+                         "Helvetica Neue",Arial,sans-serif;
+            line-height:1.7; color:var(--fg);
+            background:linear-gradient(135deg,var(--bg) 0%,#0f1835 100%);
+            padding:48px 32px; max-width:900px; margin:0 auto; min-height:100vh;
+        }
+
+        html.theme-custom body::before {
+            content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+            background:linear-gradient(135deg,
+                rgba(110,179,255,0.20) 0%,rgba(110,179,255,0.10) 25%,
+                rgba(10,14,39,0.65) 70%,rgba(10,14,39,0.85) 100%);
+            mix-blend-mode:multiply; filter:blur(14px) contrast(1.02); opacity:0.98;
+        }
+
+        html.theme-custom body::after {
+            content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+            background-image:linear-gradient(transparent 50%,rgba(255,255,255,0.01) 50%);
+            background-size:100% 6px; mix-blend-mode:soft-light; opacity:0.6;
+        }
+
+        html.theme-custom body > * { position:relative; z-index:1; }
+
+        html.theme-custom .diag-accent::before {
+            content:""; position:fixed; inset:-20% -40% -20% -40%;
+            transform:rotate(-12deg); z-index:0; pointer-events:none;
+            background:linear-gradient(90deg,rgba(110,179,255,0.22),
+                rgba(110,179,255,0.08) 40%,rgba(10,14,39,0.65) 100%);
+            filter:blur(18px); mix-blend-mode:overlay; opacity:0.98;
+        }
+
+        html.theme-custom .hero { display:flex; align-items:center; justify-content:center;
+                gap:20px; margin-bottom:24px; }
+
+        html.theme-custom .avatar-round { display:block; border-radius:50%; object-fit:cover;
+            border:4px solid rgba(255,255,255,0.06);
+            box-shadow:0 8px 24px rgba(10,14,39,0.6),0 2px 6px rgba(110,179,255,0.08); }
+
+        html.theme-custom .hero-avatar { width:160px; height:160px;
+            border:5px solid rgba(110,179,255,0.12);
+            transition:transform 0.25s ease,box-shadow 0.25s ease; }
+
+        html.theme-custom .hero-avatar:hover { transform:translateY(-6px) scale(1.02);
+            box-shadow:0 18px 40px rgba(16,24,48,0.6); }
+
+        html.theme-custom h1 { font-size:2.4rem; line-height:1.2; margin-bottom:24px;
+            background:linear-gradient(135deg,var(--fg) 0%,var(--accent) 100%);
+            -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+            background-clip:text; font-weight:800; letter-spacing:-0.5px; }
+
+        html.theme-custom h2 { font-size:1.8rem; margin-top:32px; margin-bottom:16px;
+            color:var(--accent); font-weight:700; letter-spacing:-0.3px;
+            text-shadow:-2px -2px 0 #000,2px -2px 0 #000,-2px 2px 0 #000,2px 2px 0 #000; }
+
+        html.theme-custom h3 { font-size:1.3rem; margin:28px 0 12px; color:var(--fg); font-weight:700; }
+
+        html.theme-custom h4,
+html.theme-custom h5,
+html.theme-custom h6 { margin:20px 0 10px; color:var(--fg-secondary); font-weight:600; }
+
+        html.theme-custom p { margin-bottom:16px; color:var(--fg-secondary); font-size:1.05rem; }
+
+        html.theme-custom strong { color:var(--fg); font-weight:700; }
+
+        html.theme-custom em { color:var(--fg-secondary); font-style:italic; }
+
+        html.theme-custom a { color:var(--accent); text-decoration:none; transition:color 0.3s ease; }
+
+        html.theme-custom a:hover { color:var(--fg); }
+
+        /* Immagini contenuto: block centrate */
+        html.theme-custom article img { max-width:100%; height:auto; border-radius:6px;
+            display:block; margin:16px auto; }
+
+        /* Immagini inline dentro un paragrafo di testo */
+        html.theme-custom article p img { display:inline-block; vertical-align:middle; margin:0 2px; }
+
+        /* Badge: riga flex allineata a sinistra, DOPO article img per specificità */
+        html.theme-custom .badges {
+            display:flex;
+            flex-direction:row;
+            flex-wrap:wrap;
+            align-items:center;
+            justify-content:flex-start;
+            gap:6px;
+            margin:12px 0;
+        }
+
+        /* Specificità (0,0,2,1) batte sia article img (0,0,0,2) che .badges img (0,0,1,1) */
+        html.theme-custom article .badges img,
+html.theme-custom .badges img {
+            height:22px;
+            width:auto;
+            display:inline-block !important;
+            vertical-align:middle;
+            margin:0;
+            border-radius:3px;
+            filter:drop-shadow(0 1px 3px rgba(0,0,0,0.25));
+            transition:transform 0.22s cubic-bezier(.2,.9,.3,1), filter 0.22s;
+            transform-origin:center;
+        }
+
+        html.theme-custom article .badges img:hover,
+html.theme-custom .badges img:hover {
+            transform:translateY(-3px) scale(1.05);
+            filter:drop-shadow(0 6px 12px rgba(110,179,255,0.22));
+        }
+
+        html.theme-custom ul,
+html.theme-custom ol { margin:16px 0 16px 24px; }
+
+        html.theme-custom li { margin-bottom:10px; color:var(--fg-secondary); }
+
+        html.theme-custom blockquote { font-style:italic; color:var(--muted);
+            border-left:4px solid var(--accent); padding:16px 20px;
+            background:rgba(110,179,255,0.08); border-radius:4px; margin:20px 0; }
+
+        html.theme-custom hr { border:0; border-top:2px solid var(--border); margin:40px 0; opacity:0.6; }
+
+        html.theme-custom table { width:100%; border-collapse:collapse; margin:24px 0;
+            border-radius:9px; overflow:hidden; background:var(--bg-secondary);
+            box-shadow:9px 22px 22px rgba(0,0,0,0.3); border:3px solid var(--accent); }
+
+        html.theme-custom thead { background:linear-gradient(90deg,
+            rgba(110,179,255,0.15) 0%,rgba(110,179,255,0.05) 100%); }
+
+        html.theme-custom th { padding:16px 12px; color:var(--accent); font-weight:700; text-align:left;
+            border-bottom:2px solid var(--border); font-size:0.95rem;
+            text-transform:uppercase; letter-spacing:0.5px; }
+
+        html.theme-custom td { padding:14px 12px; border-bottom:1px solid var(--border);
+            color:var(--fg-secondary); font-size:0.95rem; }
+
+        html.theme-custom tbody tr:hover { background:rgba(110,179,255,0.1); transition:background 0.2s ease; }
+
+        html.theme-custom tbody tr:last-child td { border-bottom:none; }
+
+        html.theme-custom code { font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;
+            font-size:0.9em; background:rgba(110,179,255,0.12);
+            border:1px solid rgba(110,179,255,0.2); border-radius:5px;
+            padding:0.2em 0.45em; color:var(--accent); }
+
+        html.theme-custom pre { background:#0b111e; border:1px solid var(--border); border-radius:8px;
+            padding:16px; overflow:auto; margin:16px 0; line-height:1.5; }
+
+        html.theme-custom pre code { background:transparent; border:none; padding:0;
+            color:#e6eef8; font-size:0.88rem; }
+
+        html.theme-custom input[type="checkbox"] { margin-right:6px; accent-color:var(--accent); }
+
+        html.theme-custom a[href$=".pdf"]::after { content:" 📕"; font-size:.8em; }
+
+        html.theme-custom .file-list { background:var(--bg-secondary); border:1px solid var(--border);
+            border-radius:8px; padding:16px; margin:24px 0; }
+
+        html.theme-custom .file-list h3 { margin:0 0 12px; }
+
+        html.theme-custom .file-list ul { list-style:none; padding:0; margin:0; }
+
+        html.theme-custom .file-list li { padding:6px 0; border-bottom:1px solid var(--border); font-size:.95em; }
+
+        html.theme-custom .file-list li:last-child { border-bottom:none; }
+
+        html.theme-custom .file-icon { margin-right:6px; }
+
+        html.theme-custom footer { margin-top:40px; color:var(--muted); font-size:0.95rem;
+            padding-top:20px; border-top:2px solid var(--border); text-align:center; }
+
+        @media (max-width:768px) {
+
+            html.theme-custom body { padding:32px 16px; }
+
+            html.theme-custom h1 { font-size:1.8rem; }
+
+            html.theme-custom h2 { font-size:1.4rem; }
+
+            html.theme-custom table { font-size:0.9rem; }
+
+            html.theme-custom td,
+html.theme-custom th { padding:10px 8px; }
+
+            html.theme-custom .hero { flex-direction:column; gap:12px; }
+
+            html.theme-custom .hero-avatar { width:100px; height:100px; }
+
+        
+}
+
+        
+    </style>
+
+    <!-- condiviso: highlighting + toggle button + transizioni -->
+    <style id="css-shared">
+
+/* --- syntax highlighting (condiviso) --- */
+pre { line-height: 125%; }
+td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+.highlight .hll { background-color: #49483e }
+.highlight { background: #272822; color: #F8F8F2 }
+.highlight .c { color: #959077 } /* Comment */
+.highlight .err { color: #ED007E; background-color: #1E0010 } /* Error */
+.highlight .esc { color: #F8F8F2 } /* Escape */
+.highlight .g { color: #F8F8F2 } /* Generic */
+.highlight .k { color: #66D9EF } /* Keyword */
+.highlight .l { color: #AE81FF } /* Literal */
+.highlight .n { color: #F8F8F2 } /* Name */
+.highlight .o { color: #FF4689 } /* Operator */
+.highlight .x { color: #F8F8F2 } /* Other */
+.highlight .p { color: #F8F8F2 } /* Punctuation */
+.highlight .ch { color: #959077 } /* Comment.Hashbang */
+.highlight .cm { color: #959077 } /* Comment.Multiline */
+.highlight .cp { color: #959077 } /* Comment.Preproc */
+.highlight .cpf { color: #959077 } /* Comment.PreprocFile */
+.highlight .c1 { color: #959077 } /* Comment.Single */
+.highlight .cs { color: #959077 } /* Comment.Special */
+.highlight .gd { color: #FF4689 } /* Generic.Deleted */
+.highlight .ge { color: #F8F8F2; font-style: italic } /* Generic.Emph */
+.highlight .ges { color: #F8F8F2; font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+.highlight .gr { color: #F8F8F2 } /* Generic.Error */
+.highlight .gh { color: #F8F8F2 } /* Generic.Heading */
+.highlight .gi { color: #A6E22E } /* Generic.Inserted */
+.highlight .go { color: #66D9EF } /* Generic.Output */
+.highlight .gp { color: #FF4689; font-weight: bold } /* Generic.Prompt */
+.highlight .gs { color: #F8F8F2; font-weight: bold } /* Generic.Strong */
+.highlight .gu { color: #959077 } /* Generic.Subheading */
+.highlight .gt { color: #F8F8F2 } /* Generic.Traceback */
+.highlight .kc { color: #66D9EF } /* Keyword.Constant */
+.highlight .kd { color: #66D9EF } /* Keyword.Declaration */
+.highlight .kn { color: #FF4689 } /* Keyword.Namespace */
+.highlight .kp { color: #66D9EF } /* Keyword.Pseudo */
+.highlight .kr { color: #66D9EF } /* Keyword.Reserved */
+.highlight .kt { color: #66D9EF } /* Keyword.Type */
+.highlight .ld { color: #E6DB74 } /* Literal.Date */
+.highlight .m { color: #AE81FF } /* Literal.Number */
+.highlight .s { color: #E6DB74 } /* Literal.String */
+.highlight .na { color: #A6E22E } /* Name.Attribute */
+.highlight .nb { color: #F8F8F2 } /* Name.Builtin */
+.highlight .nc { color: #A6E22E } /* Name.Class */
+.highlight .no { color: #66D9EF } /* Name.Constant */
+.highlight .nd { color: #A6E22E } /* Name.Decorator */
+.highlight .ni { color: #F8F8F2 } /* Name.Entity */
+.highlight .ne { color: #A6E22E } /* Name.Exception */
+.highlight .nf { color: #A6E22E } /* Name.Function */
+.highlight .nl { color: #F8F8F2 } /* Name.Label */
+.highlight .nn { color: #F8F8F2 } /* Name.Namespace */
+.highlight .nx { color: #A6E22E } /* Name.Other */
+.highlight .py { color: #F8F8F2 } /* Name.Property */
+.highlight .nt { color: #FF4689 } /* Name.Tag */
+.highlight .nv { color: #F8F8F2 } /* Name.Variable */
+.highlight .ow { color: #FF4689 } /* Operator.Word */
+.highlight .pm { color: #F8F8F2 } /* Punctuation.Marker */
+.highlight .w { color: #F8F8F2 } /* Text.Whitespace */
+.highlight .mb { color: #AE81FF } /* Literal.Number.Bin */
+.highlight .mf { color: #AE81FF } /* Literal.Number.Float */
+.highlight .mh { color: #AE81FF } /* Literal.Number.Hex */
+.highlight .mi { color: #AE81FF } /* Literal.Number.Integer */
+.highlight .mo { color: #AE81FF } /* Literal.Number.Oct */
+.highlight .sa { color: #E6DB74 } /* Literal.String.Affix */
+.highlight .sb { color: #E6DB74 } /* Literal.String.Backtick */
+.highlight .sc { color: #E6DB74 } /* Literal.String.Char */
+.highlight .dl { color: #E6DB74 } /* Literal.String.Delimiter */
+.highlight .sd { color: #E6DB74 } /* Literal.String.Doc */
+.highlight .s2 { color: #E6DB74 } /* Literal.String.Double */
+.highlight .se { color: #AE81FF } /* Literal.String.Escape */
+.highlight .sh { color: #E6DB74 } /* Literal.String.Heredoc */
+.highlight .si { color: #E6DB74 } /* Literal.String.Interpol */
+.highlight .sx { color: #E6DB74 } /* Literal.String.Other */
+.highlight .sr { color: #E6DB74 } /* Literal.String.Regex */
+.highlight .s1 { color: #E6DB74 } /* Literal.String.Single */
+.highlight .ss { color: #E6DB74 } /* Literal.String.Symbol */
+.highlight .bp { color: #F8F8F2 } /* Name.Builtin.Pseudo */
+.highlight .fm { color: #A6E22E } /* Name.Function.Magic */
+.highlight .vc { color: #F8F8F2 } /* Name.Variable.Class */
+.highlight .vg { color: #F8F8F2 } /* Name.Variable.Global */
+.highlight .vi { color: #F8F8F2 } /* Name.Variable.Instance */
+.highlight .vm { color: #F8F8F2 } /* Name.Variable.Magic */
+.highlight .il { color: #AE81FF } /* Literal.Number.Integer.Long */
+
+/* --- pulsante toggle --- */
+
+        #theme-toggle {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 1px solid rgba(255,255,255,0.12);
+            background: rgba(15,20,40,0.78);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            color: #a0b8d0;
+            font-size: 17px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: transform 0.18s ease, background 0.18s ease,
+                        box-shadow 0.18s ease, color 0.18s ease;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.45);
+            padding: 0;
+            line-height: 1;
+            user-select: none;
+            outline: none;
+        }
+        #theme-toggle:hover {
+            transform: scale(1.13);
+            background: rgba(30,40,70,0.92);
+            box-shadow: 0 4px 22px rgba(110,179,255,0.28);
+            color: #6eb3ff;
+            border-color: rgba(110,179,255,0.35);
+        }
+        #theme-toggle:active { transform: scale(0.93); }
+        #theme-toggle::after {
+            content: attr(title);
+            position: absolute;
+            right: calc(100% + 10px);
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(10,14,39,0.92);
+            color: #b8c5d6;
+            font-size: 12px;
+            white-space: nowrap;
+            padding: 4px 10px;
+            border-radius: 6px;
+            border: 1px solid rgba(110,179,255,0.18);
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.15s ease;
+        }
+        #theme-toggle:hover::after { opacity: 1; }
+        
+
+/* --- transizione body al cambio tema --- */
+body {
+    transition: background 0.35s ease, color 0.25s ease;
+}
+article, article * {
+    transition: color 0.25s ease, background-color 0.25s ease,
+                border-color 0.25s ease;
+}
+
+    </style>
+
+    <!-- Anti-flash: imposta solo html.className prima del paint -->
+    <script>(function(){var t=localStorage.getItem('gh-readme-theme')||'github';document.documentElement.className='theme-'+t;})();</script>
+
+    
+</head>
+<body>
+    <div class="hero" id="hero-avatar" style="display:none">
+  <img src="assets/images/avatar.jpg" alt="Avatar FabioFGBuono" class="avatar-round hero-avatar" loading="lazy" width="160" height="160">
+</div>
+    <div class="page-wrap">
+        
+        <article class="markdown-body">
+<h1 id="a-lisp-interpreter-with-schrodinger-recursion-pattern">🐈 <strong><em>A Lisp Interpreter with Schrödinger Recursion pattern</em></strong></h1>
+<div class="badges"><img alt="python" src="https://img.shields.io/badge/python-3.10%2B-blue"/>
+<img alt="depth" src="https://img.shields.io/badge/depth-42-red"/>
+<img alt="schrodinger" src="https://img.shields.io/badge/Schr%C3%B6dinger-Recursion-yellow"/>
+<img alt="kitchen" src="https://img.shields.io/badge/Kitchen%20%F0%9F%8D%B3-Culinary%20Lisp-orange"/></div>
+<p><strong>Un interprete Lisp scritto in Python da qualcuno che evidentemente non aveva niente di meglio da fare</strong></p>
+<hr/>
+<p>Ecco a voi <strong>Lisp Interpreter KE</strong>, preparati a ridere e imparare allo stesso tempo, questo codice è la porta d'ingresso a una tecnica che ho chiamato <strong><em>Schrödinger's recursion</em></strong> e che vi farà restare senza parole. Il codice è completamente autoesplicativo grazie agli assert e al gustoso naimng. 🍳👨‍🍳</p>
+<hr/>
+<div class="highlight"><pre><span></span><span class="c1"># Lisp Interpreter KE"</span>
+<span class="c1"># Depth limit: 42 (answer to everything, including stack overflow)</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Recipe</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Atom: the basic ingredient"""</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="n">name</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">name</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__eq__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">other</span><span class="p">):</span>
+        <span class="k">return</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">other</span><span class="p">,</span> <span class="n">Recipe</span><span class="p">)</span> <span class="ow">and</span> <span class="bp">self</span><span class="o">.</span><span class="n">name</span> <span class="o">==</span> <span class="n">other</span><span class="o">.</span><span class="n">name</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__hash__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="nb">hash</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">name</span><span class="p">)</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Platter</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""List a collection of dishes"""</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">dishes</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">dishes</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">dishes</span><span class="p">)</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">"(</span><span class="si">{</span><span class="s1">' '</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="nb">repr</span><span class="p">(</span><span class="n">d</span><span class="p">)</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="n">d</span><span class="w"> </span><span class="ow">in</span><span class="w"> </span><span class="bp">self</span><span class="o">.</span><span class="n">dishes</span><span class="p">)</span><span class="si">}</span><span class="s2">)"</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__eq__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">other</span><span class="p">):</span>
+        <span class="k">return</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">other</span><span class="p">,</span> <span class="n">Platter</span><span class="p">)</span> <span class="ow">and</span> <span class="bp">self</span><span class="o">.</span><span class="n">dishes</span> <span class="o">==</span> <span class="n">other</span><span class="o">.</span><span class="n">dishes</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__hash__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="nb">hash</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">dishes</span><span class="p">)</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Kitchen</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Environment, where cooking happens"""</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">parent</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">pantry</span> <span class="o">=</span> <span class="p">{}</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">parent</span> <span class="o">=</span> <span class="n">parent</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">shelf</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">name</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">pantry</span><span class="p">:</span>
+            <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">pantry</span><span class="p">[</span><span class="n">name</span><span class="p">]</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">parent</span><span class="p">:</span>
+            <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">shelf</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
+        <span class="k">raise</span> <span class="ne">NameError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Ingredient '</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2">' not found in kitchen"</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">store</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="n">ingredient</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">pantry</span><span class="p">[</span><span class="n">name</span><span class="p">]</span> <span class="o">=</span> <span class="n">ingredient</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">clone</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">Kitchen</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="bp">self</span><span class="p">)</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">LispFunction</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""A callable that is a value, not a thunk: bounce must not call it"""</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">fn</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">fn</span> <span class="o">=</span> <span class="n">fn</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">*</span><span class="n">args</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">fn</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">)</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">"&lt;function&gt;"</span>
+
+<span class="c1"># The restaurant kitchen</span>
+<span class="n">main_kitchen</span> <span class="o">=</span> <span class="n">Kitchen</span><span class="p">()</span>
+
+<span class="c1"># Tail-call optimization:</span>
+<span class="c1"># We use a trampoline with a sentinel value that IS a function</span>
+<span class="c1"># that returns itself. &lt;&lt;&lt;Schrödinger's recursion&gt;&gt;&gt;</span>
+<span class="k">class</span><span class="w"> </span><span class="nc">Springform</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""The trampoline to bounces until it doesn't"""</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">current</span> <span class="o">=</span> <span class="kc">None</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">depth</span> <span class="o">=</span> <span class="mi">0</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">bounce</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">recipe</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">depth</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="k">assert</span> <span class="bp">self</span><span class="o">.</span><span class="n">depth</span> <span class="o">&lt;=</span> <span class="mi">42</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"Kitchen in fire! Depth exceeded 42 (current: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">depth</span><span class="si">}</span><span class="s2">)"</span>
+
+        <span class="k">if</span> <span class="nb">callable</span><span class="p">(</span><span class="n">recipe</span><span class="p">)</span> <span class="ow">and</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">recipe</span><span class="p">,</span> <span class="n">LispFunction</span><span class="p">):</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">current</span> <span class="o">=</span> <span class="n">recipe</span><span class="p">()</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">depth</span> <span class="o">-=</span> <span class="mi">1</span>
+            <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">bounce</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">current</span><span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">depth</span> <span class="o">-=</span> <span class="mi">1</span>
+            <span class="k">return</span> <span class="n">recipe</span>
+
+<span class="c1"># The global trampoline: every function returns either a value or a callable</span>
+<span class="n">springform</span> <span class="o">=</span> <span class="n">Springform</span><span class="p">()</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">is_special_form</span><span class="p">(</span><span class="n">name</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""recognizes forms that don't follow normal evaluation rules"""</span>
+    <span class="k">return</span> <span class="n">name</span> <span class="ow">in</span> <span class="p">{</span><span class="s1">'quote'</span><span class="p">,</span> <span class="s1">'lambda'</span><span class="p">,</span> <span class="s1">'if'</span><span class="p">,</span> <span class="s1">'define'</span><span class="p">,</span> <span class="s1">'defun'</span><span class="p">,</span> <span class="s1">'set!'</span><span class="p">,</span> <span class="s1">'begin'</span><span class="p">}</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">prepare</span><span class="p">(</span><span class="n">raw_input</span><span class="p">,</span> <span class="n">kitchen</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Parse s-expression into Recipe or Platter"""</span>
+    <span class="n">kitchen</span> <span class="o">=</span> <span class="n">kitchen</span> <span class="ow">or</span> <span class="n">main_kitchen</span>
+
+    <span class="n">raw_input</span> <span class="o">=</span> <span class="n">raw_input</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+
+    <span class="k">if</span> <span class="n">raw_input</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s1">'('</span><span class="p">):</span>
+        <span class="k">assert</span> <span class="n">raw_input</span><span class="o">.</span><span class="n">endswith</span><span class="p">(</span><span class="s1">')'</span><span class="p">),</span> <span class="s2">"Unmatched parentheses in kitchen"</span>
+        <span class="n">content</span> <span class="o">=</span> <span class="n">raw_input</span><span class="p">[</span><span class="mi">1</span><span class="p">:</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">content</span><span class="p">:</span>
+            <span class="k">return</span> <span class="n">Platter</span><span class="p">([])</span>
+
+        <span class="n">dishes</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="n">depth</span> <span class="o">=</span> <span class="mi">0</span>
+        <span class="n">current_dish</span> <span class="o">=</span> <span class="s2">""</span>
+
+        <span class="k">for</span> <span class="n">char</span> <span class="ow">in</span> <span class="n">content</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">char</span> <span class="o">==</span> <span class="s1">'('</span><span class="p">:</span>
+                <span class="n">depth</span> <span class="o">+=</span> <span class="mi">1</span>
+                <span class="n">current_dish</span> <span class="o">+=</span> <span class="n">char</span>
+            <span class="k">elif</span> <span class="n">char</span> <span class="o">==</span> <span class="s1">')'</span><span class="p">:</span>
+                <span class="n">depth</span> <span class="o">-=</span> <span class="mi">1</span>
+                <span class="n">current_dish</span> <span class="o">+=</span> <span class="n">char</span>
+            <span class="k">elif</span> <span class="n">char</span> <span class="ow">in</span> <span class="p">(</span><span class="s1">' '</span><span class="p">,</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">,</span> <span class="s1">'</span><span class="se">\t</span><span class="s1">'</span><span class="p">)</span> <span class="ow">and</span> <span class="n">depth</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+                <span class="k">if</span> <span class="n">current_dish</span><span class="p">:</span>
+                    <span class="n">dishes</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">prepare</span><span class="p">(</span><span class="n">current_dish</span><span class="p">,</span> <span class="n">kitchen</span><span class="p">))</span>
+                <span class="n">current_dish</span> <span class="o">=</span> <span class="s2">""</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">current_dish</span> <span class="o">+=</span> <span class="n">char</span>
+
+        <span class="k">if</span> <span class="n">current_dish</span><span class="p">:</span>
+            <span class="n">dishes</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">prepare</span><span class="p">(</span><span class="n">current_dish</span><span class="p">,</span> <span class="n">kitchen</span><span class="p">))</span>
+
+        <span class="k">return</span> <span class="n">Platter</span><span class="p">(</span><span class="n">dishes</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">try</span><span class="p">:</span>
+            <span class="k">return</span> <span class="nb">int</span><span class="p">(</span><span class="n">raw_input</span><span class="p">)</span>
+        <span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+            <span class="k">try</span><span class="p">:</span>
+                <span class="k">return</span> <span class="nb">float</span><span class="p">(</span><span class="n">raw_input</span><span class="p">)</span>
+            <span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+                <span class="k">return</span> <span class="n">Recipe</span><span class="p">(</span><span class="n">raw_input</span><span class="p">)</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">taste</span><span class="p">(</span><span class="n">platter</span><span class="p">,</span> <span class="n">kitchen</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""It is the main cooking function"""</span>
+    <span class="n">kitchen</span> <span class="o">=</span> <span class="n">kitchen</span> <span class="ow">or</span> <span class="n">main_kitchen</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">cook</span><span class="p">():</span>
+        <span class="k">nonlocal</span> <span class="n">platter</span><span class="p">,</span> <span class="n">kitchen</span>
+
+        <span class="k">assert</span> <span class="n">springform</span><span class="o">.</span><span class="n">depth</span> <span class="o">&lt;=</span> <span class="mi">42</span><span class="p">,</span> <span class="s2">"Kitchen temperature critical!"</span>
+
+        <span class="c1"># Base case</span>
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">platter</span><span class="p">,</span> <span class="p">(</span><span class="nb">int</span><span class="p">,</span> <span class="nb">float</span><span class="p">)):</span>
+            <span class="k">return</span> <span class="n">platter</span>
+
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">platter</span><span class="p">,</span> <span class="n">Recipe</span><span class="p">):</span>
+            <span class="k">return</span> <span class="n">kitchen</span><span class="o">.</span><span class="n">shelf</span><span class="p">(</span><span class="n">platter</span><span class="o">.</span><span class="n">name</span><span class="p">)</span>
+
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">platter</span><span class="p">,</span> <span class="n">Platter</span><span class="p">):</span>
+            <span class="k">if</span> <span class="ow">not</span> <span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">:</span>
+                <span class="k">return</span> <span class="n">platter</span>
+
+            <span class="n">head</span> <span class="o">=</span> <span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+
+            <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">head</span><span class="p">,</span> <span class="n">Recipe</span><span class="p">):</span>
+                <span class="k">if</span> <span class="n">head</span><span class="o">.</span><span class="n">name</span> <span class="o">==</span> <span class="s1">'quote'</span><span class="p">:</span>
+                    <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">)</span> <span class="o">==</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">"quote needs exactly one ingredient"</span>
+                    <span class="k">return</span> <span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>
+
+                <span class="k">if</span> <span class="n">head</span><span class="o">.</span><span class="n">name</span> <span class="o">==</span> <span class="s1">'if'</span><span class="p">:</span>
+                    <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">)</span> <span class="o">==</span> <span class="mi">4</span><span class="p">,</span> <span class="s2">"if needs condition, then, else"</span>
+                    <span class="n">condition</span> <span class="o">=</span> <span class="n">taste</span><span class="p">(</span><span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span> <span class="n">kitchen</span><span class="p">)</span>
+                    <span class="n">is_true</span> <span class="o">=</span> <span class="ow">not</span> <span class="p">(</span><span class="nb">isinstance</span><span class="p">(</span><span class="n">condition</span><span class="p">,</span> <span class="n">Recipe</span><span class="p">)</span> <span class="ow">and</span> <span class="n">condition</span><span class="o">.</span><span class="n">name</span> <span class="o">==</span> <span class="s1">'false'</span><span class="p">)</span>
+
+                    <span class="k">return</span> <span class="k">lambda</span><span class="p">:</span> <span class="p">(</span>
+                        <span class="n">springform</span><span class="o">.</span><span class="n">bounce</span><span class="p">(</span>
+                            <span class="k">lambda</span><span class="p">:</span> <span class="n">taste</span><span class="p">(</span><span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">[</span><span class="mi">2</span><span class="p">],</span> <span class="n">kitchen</span><span class="p">)</span>
+                        <span class="p">)</span> <span class="k">if</span> <span class="n">is_true</span> <span class="k">else</span> <span class="n">springform</span><span class="o">.</span><span class="n">bounce</span><span class="p">(</span>
+                            <span class="k">lambda</span><span class="p">:</span> <span class="n">taste</span><span class="p">(</span><span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">[</span><span class="mi">3</span><span class="p">],</span> <span class="n">kitchen</span><span class="p">)</span>
+                        <span class="p">)</span>
+                    <span class="p">)</span>
+
+                <span class="k">if</span> <span class="n">head</span><span class="o">.</span><span class="n">name</span> <span class="o">==</span> <span class="s1">'define'</span><span class="p">:</span>
+                    <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">"define needs name and value"</span>
+                    <span class="n">var_name</span> <span class="o">=</span> <span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>
+                    <span class="k">assert</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">var_name</span><span class="p">,</span> <span class="n">Recipe</span><span class="p">),</span> <span class="s2">"define: variable must be a symbol"</span>
+
+                    <span class="n">value</span> <span class="o">=</span> <span class="n">taste</span><span class="p">(</span><span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">[</span><span class="mi">2</span><span class="p">],</span> <span class="n">kitchen</span><span class="p">)</span>
+                    <span class="n">kitchen</span><span class="o">.</span><span class="n">store</span><span class="p">(</span><span class="n">var_name</span><span class="o">.</span><span class="n">name</span><span class="p">,</span> <span class="n">value</span><span class="p">)</span>
+                    <span class="k">return</span> <span class="n">Recipe</span><span class="p">(</span><span class="s1">'defined'</span><span class="p">)</span>
+
+                <span class="k">if</span> <span class="n">head</span><span class="o">.</span><span class="n">name</span> <span class="o">==</span> <span class="s1">'lambda'</span><span class="p">:</span>
+                    <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">"lambda needs params and body"</span>
+                    <span class="n">params</span> <span class="o">=</span> <span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>
+                    <span class="k">assert</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">params</span><span class="p">,</span> <span class="n">Platter</span><span class="p">),</span> <span class="s2">"lambda params must br a list... preferably a well‑chopped one"</span>
+                    <span class="n">body</span> <span class="o">=</span> <span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span>
+
+                    <span class="k">def</span><span class="w"> </span><span class="nf">baked_function</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">):</span>
+                        <span class="n">local_kitchen</span> <span class="o">=</span> <span class="n">kitchen</span><span class="o">.</span><span class="n">clone</span><span class="p">()</span>
+
+                        <span class="n">param_names</span> <span class="o">=</span> <span class="n">params</span><span class="o">.</span><span class="n">dishes</span>
+                        <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">param_names</span><span class="p">)</span> <span class="o">==</span> <span class="nb">len</span><span class="p">(</span><span class="n">args</span><span class="p">),</span> \
+                            <span class="sa">f</span><span class="s2">"Function expects </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">param_names</span><span class="p">)</span><span class="si">}</span><span class="s2"> args, got </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">args</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span>
+
+                        <span class="k">for</span> <span class="n">param</span><span class="p">,</span> <span class="n">arg</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">param_names</span><span class="p">,</span> <span class="n">args</span><span class="p">):</span>
+                            <span class="k">assert</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">param</span><span class="p">,</span> <span class="n">Recipe</span><span class="p">),</span> <span class="s2">"Parameters must be symbols"</span>
+                            <span class="n">local_kitchen</span><span class="o">.</span><span class="n">store</span><span class="p">(</span><span class="n">param</span><span class="o">.</span><span class="n">name</span><span class="p">,</span> <span class="n">arg</span><span class="p">)</span>
+
+                        <span class="k">return</span> <span class="k">lambda</span><span class="p">:</span> <span class="n">springform</span><span class="o">.</span><span class="n">bounce</span><span class="p">(</span><span class="n">taste</span><span class="p">(</span><span class="n">body</span><span class="p">,</span> <span class="n">local_kitchen</span><span class="p">))</span>
+
+                    <span class="k">return</span> <span class="n">LispFunction</span><span class="p">(</span><span class="n">baked_function</span><span class="p">)</span>
+
+                <span class="k">if</span> <span class="n">head</span><span class="o">.</span><span class="n">name</span> <span class="o">==</span> <span class="s1">'begin'</span><span class="p">:</span>
+                    <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"begin needs at least one expression"</span>
+                    <span class="k">for</span> <span class="n">expr</span> <span class="ow">in</span> <span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">[</span><span class="mi">1</span><span class="p">:</span><span class="o">-</span><span class="mi">1</span><span class="p">]:</span>
+                        <span class="n">taste</span><span class="p">(</span><span class="n">expr</span><span class="p">,</span> <span class="n">kitchen</span><span class="p">)</span>
+
+                    <span class="k">return</span> <span class="k">lambda</span><span class="p">:</span> <span class="n">springform</span><span class="o">.</span><span class="n">bounce</span><span class="p">(</span><span class="n">taste</span><span class="p">(</span><span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">],</span> <span class="n">kitchen</span><span class="p">))</span>
+
+            <span class="n">evaluated_args</span> <span class="o">=</span> <span class="p">[</span>
+                <span class="n">springform</span><span class="o">.</span><span class="n">bounce</span><span class="p">(</span><span class="n">taste</span><span class="p">(</span><span class="n">arg</span><span class="p">,</span> <span class="n">kitchen</span><span class="p">))</span> 
+                <span class="k">for</span> <span class="n">arg</span> <span class="ow">in</span> <span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">[</span><span class="mi">1</span><span class="p">:]</span>
+            <span class="p">]</span>
+
+            <span class="n">func</span> <span class="o">=</span> <span class="n">springform</span><span class="o">.</span><span class="n">bounce</span><span class="p">(</span><span class="n">taste</span><span class="p">(</span><span class="n">head</span><span class="p">,</span> <span class="n">kitchen</span><span class="p">))</span>
+
+            <span class="k">return</span> <span class="k">lambda</span><span class="p">:</span> <span class="n">springform</span><span class="o">.</span><span class="n">bounce</span><span class="p">(</span><span class="n">func</span><span class="p">(</span><span class="o">*</span><span class="n">evaluated_args</span><span class="p">))</span>
+
+        <span class="k">return</span> <span class="n">platter</span>
+
+    <span class="k">return</span> <span class="n">springform</span><span class="o">.</span><span class="n">bounce</span><span class="p">(</span><span class="n">cook</span><span class="p">())</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">serve</span><span class="p">(</span><span class="n">code</span><span class="p">,</span> <span class="n">kitchen</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""The main entry point"""</span>
+    <span class="n">kitchen</span> <span class="o">=</span> <span class="n">kitchen</span> <span class="ow">or</span> <span class="n">main_kitchen</span>
+    <span class="n">springform</span><span class="o">.</span><span class="n">depth</span> <span class="o">=</span> <span class="mi">0</span>  <span class="c1"># Reset depth counter</span>
+
+    <span class="n">parsed</span> <span class="o">=</span> <span class="n">prepare</span><span class="p">(</span><span class="n">code</span><span class="p">,</span> <span class="n">kitchen</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">taste</span><span class="p">(</span><span class="n">parsed</span><span class="p">,</span> <span class="n">kitchen</span><span class="p">)</span>
+
+    <span class="k">return</span> <span class="n">result</span>
+
+<span class="c1"># ============ BUILT-IN RECIPES ============</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">math_addition</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">):</span>
+    <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">args</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"Addition takes any number of arguments ;)"</span>
+    <span class="k">return</span> <span class="nb">sum</span><span class="p">(</span><span class="n">args</span><span class="p">)</span> <span class="k">if</span> <span class="n">args</span> <span class="k">else</span> <span class="mi">0</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">math_subtraction</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">):</span>
+    <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">args</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"Subtraction needs at least one argument"</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">args</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+    <span class="k">for</span> <span class="n">arg</span> <span class="ow">in</span> <span class="n">args</span><span class="p">[</span><span class="mi">1</span><span class="p">:]:</span>
+        <span class="n">result</span> <span class="o">-=</span> <span class="n">arg</span>
+    <span class="k">return</span> <span class="n">result</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">math_multiplication</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">):</span>
+    <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">args</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"Multiplication takes any number of arguments"</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="mi">1</span>
+    <span class="k">for</span> <span class="n">arg</span> <span class="ow">in</span> <span class="n">args</span><span class="p">:</span>
+        <span class="n">result</span> <span class="o">*=</span> <span class="n">arg</span>
+    <span class="k">return</span> <span class="n">result</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">math_division</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">):</span>
+    <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">args</span><span class="p">)</span> <span class="o">==</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">"Division takes two arguments"</span>
+    <span class="n">dividend</span><span class="p">,</span> <span class="n">divisor</span> <span class="o">=</span> <span class="n">args</span>
+    <span class="k">assert</span> <span class="n">divisor</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"Division by zero makes the kitchen blow up"</span>
+    <span class="k">return</span> <span class="n">dividend</span> <span class="o">/</span> <span class="n">divisor</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">comparison_equal</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">):</span>
+    <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">args</span><span class="p">)</span> <span class="o">==</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">"= compares two things"</span>
+    <span class="k">return</span> <span class="n">Recipe</span><span class="p">(</span><span class="s1">'true'</span><span class="p">)</span> <span class="k">if</span> <span class="n">args</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">==</span> <span class="n">args</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="k">else</span> <span class="n">Recipe</span><span class="p">(</span><span class="s1">'false'</span><span class="p">)</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">comparison_less</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">):</span>
+    <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">args</span><span class="p">)</span> <span class="o">==</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">"&lt; compares two numbers"</span>
+    <span class="k">return</span> <span class="n">Recipe</span><span class="p">(</span><span class="s1">'true'</span><span class="p">)</span> <span class="k">if</span> <span class="n">args</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">&lt;</span> <span class="n">args</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="k">else</span> <span class="n">Recipe</span><span class="p">(</span><span class="s1">'false'</span><span class="p">)</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">comparison_greater</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">):</span>
+    <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">args</span><span class="p">)</span> <span class="o">==</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">"&gt; compares two numbers"</span>
+    <span class="k">return</span> <span class="n">Recipe</span><span class="p">(</span><span class="s1">'true'</span><span class="p">)</span> <span class="k">if</span> <span class="n">args</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">&gt;</span> <span class="n">args</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="k">else</span> <span class="n">Recipe</span><span class="p">(</span><span class="s1">'false'</span><span class="p">)</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">list_constructor</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">):</span>
+    <span class="k">assert</span> <span class="kc">True</span><span class="p">,</span> <span class="s2">"list can take any number of arguments"</span>
+    <span class="k">return</span> <span class="n">Platter</span><span class="p">(</span><span class="n">args</span><span class="p">)</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">list_head</span><span class="p">(</span><span class="n">lst</span><span class="p">):</span>
+    <span class="k">assert</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">lst</span><span class="p">,</span> <span class="n">Platter</span><span class="p">)</span> <span class="ow">and</span> <span class="nb">len</span><span class="p">(</span><span class="n">lst</span><span class="o">.</span><span class="n">dishes</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"car needs a non-empty list"</span>
+    <span class="k">return</span> <span class="n">lst</span><span class="o">.</span><span class="n">dishes</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">list_tail</span><span class="p">(</span><span class="n">lst</span><span class="p">):</span>
+    <span class="k">assert</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">lst</span><span class="p">,</span> <span class="n">Platter</span><span class="p">)</span> <span class="ow">and</span> <span class="nb">len</span><span class="p">(</span><span class="n">lst</span><span class="o">.</span><span class="n">dishes</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"cdr needs a non-empty list"</span>
+    <span class="k">return</span> <span class="n">Platter</span><span class="p">(</span><span class="n">lst</span><span class="o">.</span><span class="n">dishes</span><span class="p">[</span><span class="mi">1</span><span class="p">:])</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">list_cons</span><span class="p">(</span><span class="n">head</span><span class="p">,</span> <span class="n">tail</span><span class="p">):</span>
+    <span class="k">assert</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">tail</span><span class="p">,</span> <span class="n">Platter</span><span class="p">),</span> <span class="s2">"cons: second argument must be a list"</span>
+    <span class="k">return</span> <span class="n">Platter</span><span class="p">([</span><span class="n">head</span><span class="p">]</span> <span class="o">+</span> <span class="nb">list</span><span class="p">(</span><span class="n">tail</span><span class="o">.</span><span class="n">dishes</span><span class="p">))</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">is_nil</span><span class="p">(</span><span class="n">val</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">Recipe</span><span class="p">(</span><span class="s1">'true'</span><span class="p">)</span> <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">val</span><span class="p">,</span> <span class="n">Platter</span><span class="p">)</span> <span class="ow">and</span> <span class="nb">len</span><span class="p">(</span><span class="n">val</span><span class="o">.</span><span class="n">dishes</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">else</span> <span class="n">Recipe</span><span class="p">(</span><span class="s1">'false'</span><span class="p">)</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">is_number</span><span class="p">(</span><span class="n">val</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">Recipe</span><span class="p">(</span><span class="s1">'true'</span><span class="p">)</span> <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">val</span><span class="p">,</span> <span class="p">(</span><span class="nb">int</span><span class="p">,</span> <span class="nb">float</span><span class="p">))</span> <span class="k">else</span> <span class="n">Recipe</span><span class="p">(</span><span class="s1">'false'</span><span class="p">)</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">is_symbol</span><span class="p">(</span><span class="n">val</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">Recipe</span><span class="p">(</span><span class="s1">'true'</span><span class="p">)</span> <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">val</span><span class="p">,</span> <span class="n">Recipe</span><span class="p">)</span> <span class="k">else</span> <span class="n">Recipe</span><span class="p">(</span><span class="s1">'false'</span><span class="p">)</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">display</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">):</span>
+    <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">args</span><span class="p">)</span> <span class="o">&gt;=</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"display needs at least one argument"</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s1">' '</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">arg</span><span class="p">)</span> <span class="k">for</span> <span class="n">arg</span> <span class="ow">in</span> <span class="n">args</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">Recipe</span><span class="p">(</span><span class="s1">'nil'</span><span class="p">)</span>
+
+<span class="c1"># Register all built-ins (wrapped in LispFunction so bounce doesn't call them as thunks)</span>
+<span class="n">main_kitchen</span><span class="o">.</span><span class="n">store</span><span class="p">(</span><span class="s1">'+'</span><span class="p">,</span> <span class="n">LispFunction</span><span class="p">(</span><span class="n">math_addition</span><span class="p">))</span>
+<span class="n">main_kitchen</span><span class="o">.</span><span class="n">store</span><span class="p">(</span><span class="s1">'-'</span><span class="p">,</span> <span class="n">LispFunction</span><span class="p">(</span><span class="n">math_subtraction</span><span class="p">))</span>
+<span class="n">main_kitchen</span><span class="o">.</span><span class="n">store</span><span class="p">(</span><span class="s1">'*'</span><span class="p">,</span> <span class="n">LispFunction</span><span class="p">(</span><span class="n">math_multiplication</span><span class="p">))</span>
+<span class="n">main_kitchen</span><span class="o">.</span><span class="n">store</span><span class="p">(</span><span class="s1">'/'</span><span class="p">,</span> <span class="n">LispFunction</span><span class="p">(</span><span class="n">math_division</span><span class="p">))</span>
+<span class="n">main_kitchen</span><span class="o">.</span><span class="n">store</span><span class="p">(</span><span class="s1">'='</span><span class="p">,</span> <span class="n">LispFunction</span><span class="p">(</span><span class="n">comparison_equal</span><span class="p">))</span>
+<span class="n">main_kitchen</span><span class="o">.</span><span class="n">store</span><span class="p">(</span><span class="s1">'&lt;'</span><span class="p">,</span> <span class="n">LispFunction</span><span class="p">(</span><span class="n">comparison_less</span><span class="p">))</span>
+<span class="n">main_kitchen</span><span class="o">.</span><span class="n">store</span><span class="p">(</span><span class="s1">'&gt;'</span><span class="p">,</span> <span class="n">LispFunction</span><span class="p">(</span><span class="n">comparison_greater</span><span class="p">))</span>
+<span class="n">main_kitchen</span><span class="o">.</span><span class="n">store</span><span class="p">(</span><span class="s1">'list'</span><span class="p">,</span> <span class="n">LispFunction</span><span class="p">(</span><span class="n">list_constructor</span><span class="p">))</span>
+<span class="n">main_kitchen</span><span class="o">.</span><span class="n">store</span><span class="p">(</span><span class="s1">'car'</span><span class="p">,</span> <span class="n">LispFunction</span><span class="p">(</span><span class="n">list_head</span><span class="p">))</span>
+<span class="n">main_kitchen</span><span class="o">.</span><span class="n">store</span><span class="p">(</span><span class="s1">'cdr'</span><span class="p">,</span> <span class="n">LispFunction</span><span class="p">(</span><span class="n">list_tail</span><span class="p">))</span>
+<span class="n">main_kitchen</span><span class="o">.</span><span class="n">store</span><span class="p">(</span><span class="s1">'cons'</span><span class="p">,</span> <span class="n">LispFunction</span><span class="p">(</span><span class="n">list_cons</span><span class="p">))</span>
+<span class="n">main_kitchen</span><span class="o">.</span><span class="n">store</span><span class="p">(</span><span class="s1">'nil?'</span><span class="p">,</span> <span class="n">LispFunction</span><span class="p">(</span><span class="n">is_nil</span><span class="p">))</span>
+<span class="n">main_kitchen</span><span class="o">.</span><span class="n">store</span><span class="p">(</span><span class="s1">'number?'</span><span class="p">,</span> <span class="n">LispFunction</span><span class="p">(</span><span class="n">is_number</span><span class="p">))</span>
+<span class="n">main_kitchen</span><span class="o">.</span><span class="n">store</span><span class="p">(</span><span class="s1">'symbol?'</span><span class="p">,</span> <span class="n">LispFunction</span><span class="p">(</span><span class="n">is_symbol</span><span class="p">))</span>
+<span class="n">main_kitchen</span><span class="o">.</span><span class="n">store</span><span class="p">(</span><span class="s1">'display'</span><span class="p">,</span> <span class="n">LispFunction</span><span class="p">(</span><span class="n">display</span><span class="p">))</span>
+<span class="n">main_kitchen</span><span class="o">.</span><span class="n">store</span><span class="p">(</span><span class="s1">'true'</span><span class="p">,</span> <span class="n">Recipe</span><span class="p">(</span><span class="s1">'true'</span><span class="p">))</span>
+<span class="n">main_kitchen</span><span class="o">.</span><span class="n">store</span><span class="p">(</span><span class="s1">'false'</span><span class="p">,</span> <span class="n">Recipe</span><span class="p">(</span><span class="s1">'false'</span><span class="p">))</span>
+
+<span class="c1"># ============ EXAMPLES ============</span>
+
+<span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s1">'__main__'</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">=== Lisp KE INTERPRETER ===</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 1: (+ 2 3 4)"</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(+ 2 3 4)"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">9</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"Expected 9, got </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="s2">"</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 2: (* (+ 2 3) 4)"</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(* (+ 2 3) 4)"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">20</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"Expected 20, got </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="s2">"</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 3: (define x 42) then (+ x 8)"</span><span class="p">)</span>
+    <span class="n">serve</span><span class="p">(</span><span class="s2">"(define x 42)"</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(+ x 8)"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">50</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"Expected 50, got </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="s2">"</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 4: (lambda (x) (* x x)) applied to 5"</span><span class="p">)</span>
+    <span class="n">serve</span><span class="p">(</span><span class="s2">"(define square (lambda (x) (* x x)))"</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(square 5)"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">25</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"Expected 25, got </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="s2">"</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 5: (if (&lt; 3 5) 'yes 'no)"</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(if (&lt; 3 5) (quote yes) (quote no))"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result</span> <span class="o">==</span> <span class="n">Recipe</span><span class="p">(</span><span class="s1">'yes'</span><span class="p">),</span> <span class="sa">f</span><span class="s2">"Expected yes, got </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="s2">"</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 6: (car (list 1 2 3))"</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(car (list 1 2 3))"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">1</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"Expected 1, got </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="s2">"</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 7: Factorial with recursion"</span><span class="p">)</span>
+    <span class="n">serve</span><span class="p">(</span><span class="s2">"""</span>
+<span class="s2">    (define fact</span>
+<span class="s2">      (lambda (n acc)</span>
+<span class="s2">        (if (= n 0)</span>
+<span class="s2">          acc</span>
+<span class="s2">          (fact (- n 1) (* acc n)))))</span>
+<span class="s2">    """</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(fact 5 1)"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">120</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"Expected 120, got </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="s2">"</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 8: THE EDGE CASE - What does (+) do?"</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(+)"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"This shouldn't work but it does! Empty sum is 0 (monoid identity).</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 9: (begin (define y 10) (+ y 5))"</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(begin (define y 10) (+ y 5))"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">15</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"Expected 15, got </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="s2">"</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 10: Checking depth limit at 42"</span><span class="p">)</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">serve</span><span class="p">(</span><span class="s2">"(define deepfact (lambda (n acc) (if (= n 0) acc (deepfact (- n 1) (* acc n)))))"</span><span class="p">)</span>
+        <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(deepfact 50 1)"</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="k">except</span> <span class="ne">AssertionError</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Caught assertion (as expected): </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 11: Subtraction with single arg"</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(- 100)"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">100</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"Expected 100, got </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="s2">"</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Unary minus returns the number itself (non-standard but consistent)</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 12: (* 5 0)"</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(* 5 0)"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">0</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"Expected 0, got </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="s2">"</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 13: Function returning function"</span><span class="p">)</span>
+    <span class="n">serve</span><span class="p">(</span><span class="s2">"""</span>
+<span class="s2">    (define make-adder</span>
+<span class="s2">      (lambda (x)</span>
+<span class="s2">        (lambda (y)</span>
+<span class="s2">          (+ x y))))</span>
+<span class="s2">    """</span><span class="p">)</span>
+    <span class="n">serve</span><span class="p">(</span><span class="s2">"(define add-5 (make-adder 5))"</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(add-5 3)"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">8</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"Expected 8, got </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="s2">"</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 14: (quote (1 2 3))"</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(quote (1 2 3))"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result</span> <span class="o">==</span> <span class="n">Platter</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]),</span> <span class="sa">f</span><span class="s2">"Expected list, got </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="s2">"</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 15: Type predicates"</span><span class="p">)</span>
+    <span class="n">result1</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(number? 42)"</span><span class="p">)</span>
+    <span class="n">result2</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(symbol? (quote x))"</span><span class="p">)</span>
+    <span class="n">result3</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(nil? (list))"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result1</span> <span class="o">==</span> <span class="n">Recipe</span><span class="p">(</span><span class="s1">'true'</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result2</span> <span class="o">==</span> <span class="n">Recipe</span><span class="p">(</span><span class="s1">'true'</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result3</span> <span class="o">==</span> <span class="n">Recipe</span><span class="p">(</span><span class="s1">'true'</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"(number? 42) = </span><span class="si">{</span><span class="n">result1</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"(symbol? 'x) = </span><span class="si">{</span><span class="n">result2</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"(nil? (list)) = </span><span class="si">{</span><span class="n">result3</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 16: ANOTHER EDGE CASE - Nested empty operations"</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(+ (*) (- 0))"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"(*) returns 1, (- 0) returns 0, sum is 1.</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 17: Begin with display (side effect)"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Output: "</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="s2">""</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(begin (display (quote Hello)) (display (quote World)) 42)"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">42</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Final result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 18: If with explicit false"</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(if (quote false) 1 2)"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">2</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"Expected 2 (false branch), got </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="s2">"</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 19: (cons 1 (list 2 3))"</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(cons 1 (list 2 3))"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result</span> <span class="o">==</span> <span class="n">Platter</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">])</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 20: (car (cdr (list 1 2 3)))"</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(car (cdr (list 1 2 3)))"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">2</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 21: Fibonacci"</span><span class="p">)</span>
+    <span class="n">serve</span><span class="p">(</span><span class="s2">"""</span>
+<span class="s2">    (define fib</span>
+<span class="s2">      (lambda (n)</span>
+<span class="s2">        (if (&lt; n 2)</span>
+<span class="s2">          n</span>
+<span class="s2">          (+ (fib (- n 1)) (fib (- n 2))))))</span>
+<span class="s2">    """</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(fib 6)"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">8</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 22: Multiple comparisons"</span><span class="p">)</span>
+    <span class="n">result1</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(= 5 5)"</span><span class="p">)</span>
+    <span class="n">result2</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(&lt; 3 7)"</span><span class="p">)</span>
+    <span class="n">result3</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(&gt; 10 5)"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"(= 5 5) = </span><span class="si">{</span><span class="n">result1</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"(&lt; 3 7) = </span><span class="si">{</span><span class="n">result2</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"(&gt; 10 5) = </span><span class="si">{</span><span class="n">result3</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 23: Empty multiplication (*)"</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(*)"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">1</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"ANOTHER EDGE CASE! Monoid identity for multiplication.</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 24: Testing near-limit recursion"</span><span class="p">)</span>
+    <span class="n">serve</span><span class="p">(</span><span class="s2">"""</span>
+<span class="s2">    (define countdown</span>
+<span class="s2">      (lambda (n)</span>
+<span class="s2">        (if (= n 0)</span>
+<span class="s2">          (quote done)</span>
+<span class="s2">          (countdown (- n 1)))))</span>
+<span class="s2">    """</span><span class="p">)</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(countdown 40)"</span><span class="p">)</span>
+        <span class="k">assert</span> <span class="n">result</span> <span class="o">==</span> <span class="n">Recipe</span><span class="p">(</span><span class="s1">'done'</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"✓ Survived depth 40</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+    <span class="k">except</span> <span class="ne">AssertionError</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
+        <span class="k">if</span> <span class="s2">"depth"</span> <span class="ow">in</span> <span class="nb">str</span><span class="p">(</span><span class="n">e</span><span class="p">)</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span> <span class="ow">or</span> <span class="s2">"kitchen"</span> <span class="ow">in</span> <span class="nb">str</span><span class="p">(</span><span class="n">e</span><span class="p">)</span><span class="o">.</span><span class="n">lower</span><span class="p">():</span>
+            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"✗ Failed at depth 40: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="k">raise</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Test 25: Multi-param lambda"</span><span class="p">)</span>
+    <span class="n">serve</span><span class="p">(</span><span class="s2">"""</span>
+<span class="s2">    (define add3</span>
+<span class="s2">      (lambda (x y z)</span>
+<span class="s2">        (+ x y z)))</span>
+<span class="s2">    """</span><span class="p">)</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">serve</span><span class="p">(</span><span class="s2">"(add3 1 2 3)"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">result</span> <span class="o">==</span> <span class="mi">6</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Result: </span><span class="si">{</span><span class="n">result</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">🐈 ALL TESTS COMPLETED SUCCESSFULLY</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+</pre></div>
+<h2 id="larchitettura-della-cucina">L'architettura della cucina</h2>
+<p>Entriamo nei gustosi dettagli della struttura del progetto, la parte più divertente del progetto sono le piccole scelte tecniche che trasformano un codice semplice in un piatto sperimentale. Ad esempio alcune chiamate non restituiscono il piatto pronto ma un ordine da eseguire più tardi. Questo permette di modellare la lazy evaluation senza cambiare la sintassi del linguaggio. Gli ordini possono essere annidati e rimbalzati fino a quando non arriva il piatto finale, e ogni lambda riceve la sua mini-cucina clonata dal contesto esterno. Questo garantisce che i parametri locali non contaminino la dispensa globale e permette di sperimentare scope lessicali senza sorprese, ma sarà tutto più chiaro più avanti.</p>
+<h3 id="recipe-gli-atomi"><code>Recipe</code>: gli atomi</h3>
+<p>Un atomo Lisp è un simbolo con un'identità unica e qui si chiama <code>Recipe</code>.</p>
+<div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Recipe</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="n">name</span>
+</pre></div>
+<p><code>__eq__</code> confronta per nome, <code>__hash__</code> permette agli atomi di stare nei dizionari. Gli atomi rappresentano simboli (<code>x</code>, <code>fact</code>), booleani (<code>true</code>, <code>false</code>), e valori di ritorno speciali come <code>defined</code> e <code>nil</code>. Niente di esotico.</p>
+<h3 id="platter-le-liste"><code>Platter</code>: le liste</h3>
+<p>Le S-expression sono liste, noi per coerenza e perché ci piacciono le chiamiano <code>Platter</code>.</p>
+<div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Platter</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">dishes</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">dishes</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">dishes</span><span class="p">)</span>
+</pre></div>
+<p>Immutabili per costruzione (tupla, non lista). <code>__repr__</code> stampa in notazione Lisp: <code>(elem1 elem2 ...)</code>. Anche <code>Platter</code> è hashable, il che non serve quasi mai ma è coerente.</p>
+<h3 id="kitchen-gli-ambienti-lessicali"><code>Kitchen</code>: gli ambienti lessicali</h3>
+<p>Ogni <code>Kitchen</code> ha un <code>pantry</code> (dizionario locale) e un <code>parent</code> (la cucina esterna).</p>
+<div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Kitchen</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">parent</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">pantry</span> <span class="o">=</span> <span class="p">{}</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">parent</span> <span class="o">=</span> <span class="n">parent</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">shelf</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">name</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">pantry</span><span class="p">:</span>
+            <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">pantry</span><span class="p">[</span><span class="n">name</span><span class="p">]</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">parent</span><span class="p">:</span>
+            <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">parent</span><span class="o">.</span><span class="n">shelf</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
+        <span class="k">raise</span> <span class="ne">NameError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Ingredient '</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2">' not found in kitchen"</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">clone</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">Kitchen</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="bp">self</span><span class="p">)</span>
+</pre></div>
+<p><code>shelf()</code> sale la catena dei parent fino a trovare il simbolo o esplodere con <code>NameError</code>. Mentre <code>clone()</code> crea un ambiente figlio, viene usato ogni volta che si chiama una lambda, per isolare i parametri locali dal contesto esterno. </p>
+<h3 id="lispfunction"><code>LispFunction</code></h3>
+<p>È un wrapper che dice a <code>bounce</code> "questo callable è un <em>valore</em>, non un thunk da eseguire".</p>
+<div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">LispFunction</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">fn</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">fn</span> <span class="o">=</span> <span class="n">fn</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">*</span><span class="n">args</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">fn</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">)</span>
+</pre></div>
+<p>È callable, ma non è una lambda... Ne capirete il perché nella sezione sul trampoline.</p>
+<h2 id="il-trampoline">Il trampoline</h2>
+<p>Python non supporta TCO, quindi ogni chiamata ricorsiva accumula un frame sullo stack e per un interprete Lisp che vuole supportare ricorsione profonda signiica andare a fuoco ma c'è un ingrediente che risolve, il trampoline, cosa significa? Le funzioni ritornano lambda invece di chiamarsi direttamente, e <code>bounce</code> le esegue in sequenza.</p>
+<h3 id="springform-il-trampoline-con-il-contatore-esistenziale"><code>Springform</code>: il trampoline con il contatore esistenziale</h3>
+<div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Springform</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">current</span> <span class="o">=</span> <span class="kc">None</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">depth</span> <span class="o">=</span> <span class="mi">0</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">bounce</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">recipe</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">depth</span> <span class="o">+=</span> <span class="mi">1</span>
+        <span class="k">assert</span> <span class="bp">self</span><span class="o">.</span><span class="n">depth</span> <span class="o">&lt;=</span> <span class="mi">42</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"Kitchen fire! Depth exceeded 42 (current: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">depth</span><span class="si">}</span><span class="s2">)"</span>
+
+        <span class="k">if</span> <span class="nb">callable</span><span class="p">(</span><span class="n">recipe</span><span class="p">)</span> <span class="ow">and</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">recipe</span><span class="p">,</span> <span class="n">LispFunction</span><span class="p">):</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">current</span> <span class="o">=</span> <span class="n">recipe</span><span class="p">()</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">depth</span> <span class="o">-=</span> <span class="mi">1</span>
+            <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">bounce</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">current</span><span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">depth</span> <span class="o">-=</span> <span class="mi">1</span>
+            <span class="k">return</span> <span class="n">recipe</span>
+</pre></div>
+<p>Notiamo che <code>bounce</code> si chiama <em>ricorsivamente</em>, in un trampoline classico userebbe un loop <code>while callable</code>. Questo significa che lo stack Python cresce comunque, solo più lentamente. Non è TCO vero!</p>
+<p>Ma più interessante, il discriminante è <code>callable(recipe) and not isinstance(recipe, LispFunction)</code>, quindi <em>rimbalza tutto quello che è callable, tranne le funzioni Lisp</em>. Il che significa che <code>bounce</code> non sa cosa ha davanti finché non lo guarda, e questa è l'idea di Schrödinger applicata al codice.</p>
+<h3 id="il-paradosso">Il paradosso</h3>
+<p>La nostra <code>cook()</code> (la funzione interna di <code>taste</code>) cucina due tipi di cose:</p>
+<ul>
+<li>Un <strong>valore concreto</strong>: un numero, un <code>Recipe</code>, un <code>Platter</code>, una <code>LispFunction</code></li>
+<li>Una <strong>lambda nuda</strong>: una computazione differita da rimbalzare</li>
+</ul>
+<p><code>bounce</code> riceve il risultato e deve decidere cosa farne. Il discriminante è <code>callable()</code>.</p>
+<ul>
+<li>Una lambda nuda è callable, va eseguita e rimbalzata</li>
+<li>Una <code>LispFunction</code> è callable, è un valore, non va toccata</li>
+<li>Un numero non è callable, è un valore</li>
+<li>Un <code>Recipe</code> non è callable, è un valore</li>
+</ul>
+<p>Quindi <em>prima</em> che <code>bounce</code> guardi, il risultato di <code>cook()</code> si trova in uno stato di <em>sovrapposizione</em> per così dire, quindi sta cosa potrebbe essere qualcosa da rimbalzare ancora, o potrebbe essere il valore finale. Non lo sai finché <code>bounce</code> non fa l'osservazione come nel famoso esperimento mentale del gatto.</p>
+<div class="highlight"><pre><span></span>cook() → {valore concreto ∪ lambda da rimbalzare}
+             ↓
+           bounce() ← l'osservatore che collassa lo stato
+</pre></div>
+<p>Lo so è assurdo e non lo farebbe nessuno me è volutamente così e l'ambiguità viene gestita esplicitamente tramite <code>LispFunction</code> come sentinel.</p>
+<h3 id="esempio-numerico">Esempio numerico</h3>
+<div class="highlight"><pre><span></span>1. taste(['+', 1, 2])
+   ↓
+2. cook() valuta:
+   '+' → LispFunction(math_addition)
+   1   → 1
+   2   → 2
+   ritorna lambda: springform.bounce(math_addition(1, 2))
+   ↓ una LAMBDA NUDA
+
+3. bounce(lambda)
+   callable? SÌ, e non è LispFunction → esegue la lambda
+   math_addition(1, 2) = 3
+   → bounce(3)
+
+4. bounce(3)
+   callable? NO → ritorna 3
+</pre></div>
+<p>Al passo 2, il valore <code>3</code> esiste già dentro la lambda, ma al passo 3, <code>bounce</code> non sa ancora che esiste. Il valore è simultaneamente calcolato (dentro la lambda) e non-osservato (la lambda non è stata ancora eseguita). Solo al passo 4, quando <code>bounce</code> vede un non-callable, il valore collassa definitivamente.</p>
+<h2 id="il-parsing">Il parsing</h2>
+<p>Il parsing, l'amore di una vita... comunque <code>prepare()</code> converte una stringa in <code>Recipe</code> o <code>Platter</code>, tutto fatto in casa come una volta.</p>
+<div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">prepare</span><span class="p">(</span><span class="n">raw_input</span><span class="p">,</span> <span class="n">kitchen</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+    <span class="n">raw_input</span> <span class="o">=</span> <span class="n">raw_input</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+
+    <span class="k">if</span> <span class="n">raw_input</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s1">'('</span><span class="p">):</span>
+        <span class="n">content</span> <span class="o">=</span> <span class="n">raw_input</span><span class="p">[</span><span class="mi">1</span><span class="p">:</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+        <span class="n">dishes</span><span class="p">,</span> <span class="n">depth</span><span class="p">,</span> <span class="n">current_dish</span> <span class="o">=</span> <span class="p">[],</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">""</span>
+
+        <span class="k">for</span> <span class="n">char</span> <span class="ow">in</span> <span class="n">content</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">char</span> <span class="o">==</span> <span class="s1">'('</span><span class="p">:</span>
+                <span class="n">depth</span> <span class="o">+=</span> <span class="mi">1</span>
+                <span class="n">current_dish</span> <span class="o">+=</span> <span class="n">char</span>
+            <span class="k">elif</span> <span class="n">char</span> <span class="o">==</span> <span class="s1">')'</span><span class="p">:</span>
+                <span class="n">depth</span> <span class="o">-=</span> <span class="mi">1</span>
+                <span class="n">current_dish</span> <span class="o">+=</span> <span class="n">char</span>
+            <span class="k">elif</span> <span class="n">char</span> <span class="ow">in</span> <span class="p">(</span><span class="s1">' '</span><span class="p">,</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span><span class="p">,</span> <span class="s1">'</span><span class="se">\t</span><span class="s1">'</span><span class="p">)</span> <span class="ow">and</span> <span class="n">depth</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+                <span class="k">if</span> <span class="n">current_dish</span><span class="p">:</span>
+                    <span class="n">dishes</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">prepare</span><span class="p">(</span><span class="n">current_dish</span><span class="p">,</span> <span class="n">kitchen</span><span class="p">))</span>
+                <span class="n">current_dish</span> <span class="o">=</span> <span class="s2">""</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">current_dish</span> <span class="o">+=</span> <span class="n">char</span>
+
+        <span class="k">if</span> <span class="n">current_dish</span><span class="p">:</span>
+            <span class="n">dishes</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">prepare</span><span class="p">(</span><span class="n">current_dish</span><span class="p">,</span> <span class="n">kitchen</span><span class="p">))</span>
+        <span class="k">return</span> <span class="n">Platter</span><span class="p">(</span><span class="n">dishes</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">try</span><span class="p">:</span> <span class="k">return</span> <span class="nb">int</span><span class="p">(</span><span class="n">raw_input</span><span class="p">)</span>
+        <span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span>
+            <span class="k">try</span><span class="p">:</span> <span class="k">return</span> <span class="nb">float</span><span class="p">(</span><span class="n">raw_input</span><span class="p">)</span>
+            <span class="k">except</span> <span class="ne">ValueError</span><span class="p">:</span> <span class="k">return</span> <span class="n">Recipe</span><span class="p">(</span><span class="n">raw_input</span><span class="p">)</span>
+</pre></div>
+<p>I separatori sono spazio, <code>\n</code> e <code>\t</code>, il che permette di passare espressioni multi-riga a <code>serve()</code>. </p>
+<h3 id="forme-speciali">Forme speciali</h3>
+<p>Le forme speciali non seguono la regola standard di "valuta tutti gli argomenti, poi applica la funzione" ma come per ogni cuoco che si rispetti questo piatto ha una sua identità quindi ognuna ha le sue regole.</p>
+<p><strong><code>quote</code></strong>: previene la valutazione. <code>(quote x)</code> ritorna l'atomo <code>x</code> invece di cercarlo nell'ambiente. Essenziale per manipolare il codice come dato.</p>
+<p><strong><code>if</code></strong>: valuta solo il ramo scelto, mai entrambi. Solo l'atomo <code>false</code> è falso; tutto il resto è vero, incluso <code>0</code>, inclusa la lista vuota. È una scelta deliberata che diverge da Scheme (dove <code>#f</code> è l'unico falso) ma è internamente coerente. Non è "IF" la poesia di Kipling, ma leggetela lo stesso che è bellissima.</p>
+<div class="highlight"><pre><span></span><span class="n">condition</span> <span class="o">=</span> <span class="n">taste</span><span class="p">(</span><span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span> <span class="n">kitchen</span><span class="p">)</span>
+<span class="n">is_true</span> <span class="o">=</span> <span class="ow">not</span> <span class="p">(</span><span class="nb">isinstance</span><span class="p">(</span><span class="n">condition</span><span class="p">,</span> <span class="n">Recipe</span><span class="p">)</span> <span class="ow">and</span> <span class="n">condition</span><span class="o">.</span><span class="n">name</span> <span class="o">==</span> <span class="s1">'false'</span><span class="p">)</span>
+<span class="k">return</span> <span class="k">lambda</span><span class="p">:</span> <span class="p">(</span>
+    <span class="n">springform</span><span class="o">.</span><span class="n">bounce</span><span class="p">(</span><span class="k">lambda</span><span class="p">:</span> <span class="n">taste</span><span class="p">(</span><span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">[</span><span class="mi">2</span><span class="p">],</span> <span class="n">kitchen</span><span class="p">))</span>
+    <span class="k">if</span> <span class="n">is_true</span> <span class="k">else</span>
+    <span class="n">springform</span><span class="o">.</span><span class="n">bounce</span><span class="p">(</span><span class="k">lambda</span><span class="p">:</span> <span class="n">taste</span><span class="p">(</span><span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">[</span><span class="mi">3</span><span class="p">],</span> <span class="n">kitchen</span><span class="p">))</span>
+<span class="p">)</span>
+</pre></div>
+<p><strong><code>define</code></strong>: modifica l'ambiente come side-effect e ritorna <code>Recipe('defined')</code>. Non ritorna il valore definito, ritorna <code>defined</code>.</p>
+<p><strong><code>lambda</code></strong>: Crea una <code>LispFunction</code> che cattura l'ambiente corrente (closure). Quando chiamata, clona la <code>Kitchen</code>, lega i parametri, e ritorna una <strong>lambda nuda</strong>, non una <code>LispFunction</code>.</p>
+<div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">baked_function</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">):</span>
+    <span class="n">local_kitchen</span> <span class="o">=</span> <span class="n">kitchen</span><span class="o">.</span><span class="n">clone</span><span class="p">()</span>
+    <span class="k">for</span> <span class="n">param</span><span class="p">,</span> <span class="n">arg</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">param_names</span><span class="p">,</span> <span class="n">args</span><span class="p">):</span>
+        <span class="n">local_kitchen</span><span class="o">.</span><span class="n">store</span><span class="p">(</span><span class="n">param</span><span class="o">.</span><span class="n">name</span><span class="p">,</span> <span class="n">arg</span><span class="p">)</span>
+    <span class="k">return</span> <span class="k">lambda</span><span class="p">:</span> <span class="n">springform</span><span class="o">.</span><span class="n">bounce</span><span class="p">(</span><span class="n">taste</span><span class="p">(</span><span class="n">body</span><span class="p">,</span> <span class="n">local_kitchen</span><span class="p">))</span>
+
+<span class="k">return</span> <span class="n">LispFunction</span><span class="p">(</span><span class="n">baked_function</span><span class="p">)</span>
+</pre></div>
+<p>Quindi <code>baked_function</code> è avvolto in <code>LispFunction</code> (quindi <code>bounce</code> non lo chiama quando lo incontra come valore), ma <em>dentro</em> ritorna una lambda nuda (quindi <code>bounce</code> la rimbalza quando viene chiamata). È la distinzione tra "questa funzione è un valore che qualcuno vorrà chiamare dopo" e "questa computazione deve essere eseguita adesso dal trampoline".</p>
+<p><strong><code>begin</code></strong>: valuta una sequenza di espressioni e ritorna solo l'ultima. Utile per side-effect come <code>display</code>. Valuta tutto tranne l'ultima espressione per i loro effetti, poi ritorna una lambda sull'ultima in modo che anche quella passi per il trampoline.</p>
+<h3 id="chiamate-ordinarie">Chiamate ordinarie</h3>
+<p>Valuta tutti gli argomenti da sinistra a destra, valuta la funzione, ritorna una lambda nuda per il trampolining. Standard insomma.</p>
+<div class="highlight"><pre><span></span><span class="n">evaluated_args</span> <span class="o">=</span> <span class="p">[</span><span class="n">springform</span><span class="o">.</span><span class="n">bounce</span><span class="p">(</span><span class="n">taste</span><span class="p">(</span><span class="n">arg</span><span class="p">,</span> <span class="n">kitchen</span><span class="p">))</span> <span class="k">for</span> <span class="n">arg</span> <span class="ow">in</span> <span class="n">platter</span><span class="o">.</span><span class="n">dishes</span><span class="p">[</span><span class="mi">1</span><span class="p">:]]</span>
+<span class="n">func</span> <span class="o">=</span> <span class="n">springform</span><span class="o">.</span><span class="n">bounce</span><span class="p">(</span><span class="n">taste</span><span class="p">(</span><span class="n">head</span><span class="p">,</span> <span class="n">kitchen</span><span class="p">))</span>
+<span class="k">return</span> <span class="k">lambda</span><span class="p">:</span> <span class="n">springform</span><span class="o">.</span><span class="n">bounce</span><span class="p">(</span><span class="n">func</span><span class="p">(</span><span class="o">*</span><span class="n">evaluated_args</span><span class="p">))</span>
+</pre></div>
+<h2 id="i-built-in">I built-in</h2>
+<p>Tutti i built-in sono chiusi in <code>LispFunction</code> prima di essere registrati nella cucina globale, senza <code>LispFunction</code>, <code>bounce</code> li chiamerebbe come thunk ogni volta che li incontra come valori, il che porta immediatamente a <code>TypeError: 'int' object is not callable</code> e a una mezz'ora di debugging.</p>
+<p>Alcune peculiarità degne di nota:</p>
+<p><strong><code>(+)</code> ritorna <code>0</code></strong>. E' l'identità monoide dell'addizione</p>
+<p><strong><code>(*)</code> ritorna <code>1</code></strong>. Stesso ragionamento, identità monoide della moltiplicazione. Se non capisci perché <code>(*)</code> dovrebbe fare <code>1</code>, pensa a quante volte moltiplichi niente, una volta, appunto.</p>
+<p><strong><code>(- 100)</code> ritorna <code>100</code></strong>. La sottrazione unaria <em>non</em> nega il numero e QUESTO NON è un bug, è una scelta: <code>(- a b c)</code> fa <code>a - b - c</code>, e <code>(- a)</code> fa <code>a</code>. Se vuoi <code>-42</code>, fai <code>(- 0 42)</code>. <code>(- )</code> con zero argomenti solleva <code>AssertionError</code> perché la sottrazione richiede almeno un argomento su cui operare.</p>
+<p><strong><code>assert True</code> in <code>list_constructor</code></strong>. È lì. Non fa niente. È un placeholder che non è mai diventato qualcosa di più, o forse è un commento mascherato da codice. In ogni caso, è intenzionale nel senso che è rimasto lì intenzionalmente.</p>
+<p><strong><code>defun</code> e <code>set!</code></strong> sono riconosciuti da <code>is_special_form</code> ma non implementati. Lasciati come esercizio per il lettore, o per una versione futura, o per nessuno in particolare.</p>
+<h2 id="le-tre-proprieta-tecniche-del-pattern">Le tre proprietà tecniche del pattern</h2>
+<p>Quello che abbiamo visto ha un nome, anche se nessuno lo userebbe mai in produzione, <strong>Schrödinger Recursion</strong>. È un pattern dove una funzione ritorna uno di due tipi incompatibili senza specificare quale, e un osservatore esterno gestisce entrambi i casi.</p>
+<p><strong>Proprietà 1: Indecidibilità iniziale.</strong> Chi riceve il risultato di <code>cook()</code> non sa cosa ha in mano finché non lo ispeziona. Non esiste un campo <code>is_thunk</code> o un tipo <code>Maybe</code> che chiarisca la situazione prima dell'osservazione.</p>
+<div class="highlight"><pre><span></span><span class="n">x</span> <span class="o">=</span> <span class="n">cook</span><span class="p">(</span><span class="n">platter</span><span class="p">)</span>
+<span class="c1"># x è Recipe, Platter, int, float, LispFunction, o lambda nuda</span>
+<span class="c1"># Non c'è modo di saperlo senza guardare</span>
+</pre></div>
+<p><strong>Proprietà 2: Rimbalzo ricorsivo.</strong> L'osservatore non esegue la computazione una volta sola ma la esegue finché il risultato non è stabile. Se <code>cook()</code> ritorna una lambda che ritorna una lambda che ritorna <code>42</code>, <code>bounce</code> farà tre passaggi prima di fermarsi.</p>
+<div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">bounce</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">recipe</span><span class="p">):</span>
+    <span class="k">if</span> <span class="nb">callable</span><span class="p">(</span><span class="n">recipe</span><span class="p">)</span> <span class="ow">and</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">recipe</span><span class="p">,</span> <span class="n">LispFunction</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">bounce</span><span class="p">(</span><span class="n">recipe</span><span class="p">())</span>  <span class="c1"># ricorsivo, non iterativo</span>
+    <span class="k">return</span> <span class="n">recipe</span>
+</pre></div>
+<p>Nota: questo <code>bounce</code> è ricorsivo su se stesso, non iterativo come sarebbe un trampoline classico con <code>while callable</code>. Lo stack Python cresce di un frame per ogni rimbalzo, il che significa che il limite a 42 non è solo un easter egg, è anche il motivo per cui l'interprete non crolla su se stesso mentre cerca di non crollare su se stesso.</p>
+<p><strong>Proprietà 3: Uniformità della firma.</strong> <code>cook()</code> può ritornare qualsiasi cosa, e <code>bounce</code> gestisce tutto. Non ci sono percorsi separati per "caso base" e "caso ricorsivo" a livello di chiamante.</p>
+<h2 id="perche-nessuno-farebbe-mai-cosi-in-produzione">Perché nessuno farebbe mai così in produzione</h2>
+<p>Quando un errore avviene dentro una lambda che <code>bounce</code> sta eseguendo, lo stack trace mostra una catena di <code>bounce → bounce → bounce → errore</code>, senza nessuna traccia di dove nel codice Lisp l'errore è originato. L'utente vede un crash che sembra venire dal nulla, perché il punto di origine è sepolto in una closure che è già stata eseguita e dimenticata.</p>
+<div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">cook</span><span class="p">(</span><span class="n">platter</span><span class="p">):</span>
+    <span class="k">return</span> <span class="k">lambda</span><span class="p">:</span> <span class="n">operazione_che_crasha</span><span class="p">()</span>
+    <span class="c1"># L'errore è qui, ma il traceback non lo mostrerà</span>
+
+<span class="c1"># L'utente vedrà:</span>
+<span class="c1"># File "lispke.py", line 62, in bounce</span>
+<span class="c1">#     self.current = recipe()</span>
+<span class="c1"># ... e poi il crash</span>
+<span class="c1"># cook() non appare da nessuna parte</span>
+</pre></div>
+<p>Poi c'è il problema della leggibilità, che però è opinabile, chi ha letto fin qui probabilmente non è intimidito da un callable che non sa se è un valore.</p>
+<h2 id="lalternativa-esplicita-e-perche-non-e-stata-scelta">L'alternativa esplicita, e perché non è stata scelta</h2>
+<p>Il modo corretto di risolvere il problema sarebbe rendere esplicito lo stato fin dall'inizio, con tipi separati per valori e thunk:</p>
+<div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Computed</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">value</span> <span class="o">=</span> <span class="n">value</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">Deferred</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">func</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">func</span> <span class="o">=</span> <span class="n">func</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">cook</span><span class="p">(</span><span class="n">platter</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">base_case</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">Computed</span><span class="p">(</span><span class="n">x</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">Deferred</span><span class="p">(</span><span class="k">lambda</span><span class="p">:</span> <span class="n">cook</span><span class="p">(</span><span class="n">transform</span><span class="p">(</span><span class="n">x</span><span class="p">)))</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">bounce</span><span class="p">(</span><span class="n">result</span><span class="p">):</span>
+    <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">result</span><span class="p">,</span> <span class="n">Deferred</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">bounce</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">func</span><span class="p">())</span>
+    <span class="k">return</span> <span class="n">result</span><span class="o">.</span><span class="n">value</span>
+</pre></div>
+<p>Adesso <code>Computed</code> e <code>Deferred</code> sono tipi distinti, il discriminante è <code>isinstance</code> non <code>callable</code>, e i traceback mostrano <code>Deferred</code> invece di lambda anonime. Ma non è quello che è stato fatto, perché questo interprete usa <code>callable()</code> come discriminante, mantiene la sovrapposizione come caratteristica e la chiama Schrödinger Recursion invece di ammettere che è un bug risolto a metà.</p>
+<p>Il più vicino in letteratura è il visitor pattern con trampolining in Scheme:</p>
+<div class="highlight"><pre><span></span><span class="p">(</span><span class="k">define</span><span class="w"> </span><span class="p">(</span><span class="nb">eval</span><span class="w"> </span><span class="nv">expr</span><span class="w"> </span><span class="nv">env</span><span class="p">)</span>
+<span class="w">  </span><span class="p">(</span><span class="k">cond</span>
+<span class="w">    </span><span class="p">((</span><span class="nb">number?</span><span class="w"> </span><span class="nv">expr</span><span class="p">)</span><span class="w"> </span><span class="nv">expr</span><span class="p">)</span>
+<span class="w">    </span><span class="p">((</span><span class="nb">symbol?</span><span class="w"> </span><span class="nv">expr</span><span class="p">)</span><span class="w"> </span><span class="p">(</span><span class="nf">env</span><span class="w"> </span><span class="nv">expr</span><span class="p">))</span>
+<span class="w">    </span><span class="p">(</span><span class="k">else</span><span class="w"> </span><span class="p">(</span><span class="k">lambda</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">(</span><span class="nb">eval</span><span class="w"> </span><span class="p">(</span><span class="nb">car</span><span class="w"> </span><span class="nv">expr</span><span class="p">)</span><span class="w"> </span><span class="nv">env</span><span class="p">)))))</span>
+
+<span class="p">(</span><span class="k">define</span><span class="w"> </span><span class="p">(</span><span class="nf">trampoline</span><span class="w"> </span><span class="nv">f</span><span class="p">)</span>
+<span class="w">  </span><span class="p">(</span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nb">procedure?</span><span class="w"> </span><span class="nv">f</span><span class="p">)</span>
+<span class="w">      </span><span class="p">(</span><span class="nf">trampoline</span><span class="w"> </span><span class="p">(</span><span class="nf">f</span><span class="p">))</span>
+<span class="w">      </span><span class="nv">f</span><span class="p">))</span>
+</pre></div>
+<p>Ma anche qui i tipi sono espliciti, <code>(lambda ...)</code> produce un tipo distinto, e <code>(procedure? ...)</code> è un predicato di tipo, non <code>callable()</code> applicato a tutto indiscriminatamente. Il punto è che la maggior parte dei linguaggi non permette di ritornare "int o funzione" senza un wrapper esplicito ma Python sì e questo interprete ne approfitta nel modo più scomodo possibile.</p>
+<h1 id="se-siete-arrivati-fin-qui-siamo-a-34">Se siete arrivati fin qui siamo a 3/4</h1>
+<p>Nella sezione precedente abbiamo risolto il paradosso culinario di Schrödinger ma i callable che sono valori vengono marcati esplicitamente così da non essere eseguiti per errore.  Ma c'è un'altra direzione in cui si può andare, ed è molto più radicale. Invece di insegnare a <code>bounce</code> a distinguere thunk da valori, si può eliminare <code>bounce</code> del tutto, cioè se ogni ramo di <code>compute</code> ritorna una lambda, e ogni lambda viene applicata immediatamente, allora il trampolining non è una funzione esterna... è la struttura stessa del codice.</p>
+<div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">compute</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">return</span> <span class="p">(</span><span class="k">lambda</span> <span class="n">f</span><span class="p">:</span> <span class="n">f</span><span class="p">())(</span>
+        <span class="p">(</span><span class="k">lambda</span><span class="p">:</span> <span class="n">x</span><span class="p">)</span> <span class="k">if</span> <span class="n">is_base</span><span class="p">(</span><span class="n">x</span><span class="p">)</span> <span class="k">else</span> <span class="k">lambda</span><span class="p">:</span> <span class="n">compute</span><span class="p">(</span><span class="n">transform</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>
+    <span class="p">)</span>
+</pre></div>
+<p>La lambda interna <code>(lambda f: f())</code> prende il risultato della condizione e lo chiama subito. Sia che il ramo produca <code>(lambda: x)</code>, un valore wrappato, sia che produca <code>lambda: compute(transform(x))</code>, una computazione differita, entrambi vengono applicati immediatamente.</p>
+<p>La traccia per un caso base è:</p>
+<div class="highlight"><pre><span></span>compute(42)
+  → (lambda f: f())(lambda: 42)
+  → (lambda: 42)()
+  → 42
+</pre></div>
+<p>La traccia per un caso ricorsivo è:</p>
+<div class="highlight"><pre><span></span>compute(x)
+  → (lambda f: f())(lambda: compute(transform(x)))
+  → (lambda: compute(transform(x)))()
+  → compute(transform(x))
+  → (lambda f: f())(lambda: compute(transform(transform(x))))
+  → ...
+</pre></div>
+<p>Il confronto con il trampoline classico chiarisce cosa è cambiato:</p>
+<div class="highlight"><pre><span></span># Schrödinger classico: due passaggi per livello
+
+compute(x) → lambda₁
+bounce(lambda₁) → esegui
+compute(next) → lambda₂
+bounce(lambda₂) → esegui
+
+# Autoapplicazione forzata
+
+compute(x) → esecuzione immediata
+compute(next) → esecuzione immediata
+</pre></div>
+<p>...<code>bounce</code> è sparito... Ogni chiamata a <code>compute</code> si risolve da sola... Ma i casi base passano per una lambda inutile, infatti <code>(lambda: x)()</code>, crea una closure solo per applicarla subito e buttarla via. Si può ottimizzare:</p>
+<div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">compute</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="k">if</span> <span class="n">is_base</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">x</span>  <span class="c1"># nessuna lambda, nessun overhead</span>
+    <span class="k">return</span> <span class="p">(</span><span class="k">lambda</span><span class="p">:</span> <span class="n">compute</span><span class="p">(</span><span class="n">transform</span><span class="p">(</span><span class="n">x</span><span class="p">)))()</span>  <span class="c1"># solo i ricorsivi sono wrappati</span>
+</pre></div>
+<p>Adesso i casi base non passano per lambda, e i casi ricorsivi si autoapplicano. È il compromesso intelligente tra "folle" e "inutile". Vediamo anche che la forma con lambda esplicita:</p>
+<div class="highlight"><pre><span></span><span class="n">compute</span> <span class="o">=</span> <span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="p">(</span><span class="k">lambda</span> <span class="n">f</span><span class="p">:</span> <span class="n">f</span><span class="p">())(</span>
+    <span class="n">x</span> <span class="k">if</span> <span class="n">is_base</span><span class="p">(</span><span class="n">x</span><span class="p">)</span> <span class="k">else</span> <span class="k">lambda</span><span class="p">:</span> <span class="n">compute</span><span class="p">(</span><span class="n">transform</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>
+<span class="p">)</span>
+</pre></div>
+<p>e la forma equivalente con <code>if callable</code>:</p>
+<div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">compute</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
+    <span class="n">result</span> <span class="o">=</span> <span class="n">x</span> <span class="k">if</span> <span class="n">is_base</span><span class="p">(</span><span class="n">x</span><span class="p">)</span> <span class="k">else</span> <span class="k">lambda</span><span class="p">:</span> <span class="n">compute</span><span class="p">(</span><span class="n">transform</span><span class="p">(</span><span class="n">x</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">result</span><span class="p">()</span> <span class="k">if</span> <span class="nb">callable</span><span class="p">(</span><span class="n">result</span><span class="p">)</span> <span class="k">else</span> <span class="n">result</span>
+</pre></div>
+<p>producono lo stesso bytecode a runtime. Non è zucchero sintattico nel senso tecnico, Python non riconosce nessuna delle due come un costrutto speciale, ma sono semanticamente identiche.</p>
+<h2 id="quello-che-emerge-quando-il-linguaggio-capisce-cosa-stai-facendo">Quello che emerge quando il linguaggio capisce cosa stai facendo</h2>
+<p>Fin qui abbiamo fatto tutto in Python, e il risultato è funzionante, appetitoso e divertente ma è anche molto scomodo. Abbiamo lambda annidate che il compilatore non capisce, stack trace confusi, overhead nei casi base, e nessun modo per dichiarare l'intenzione in modo che il tooling ne sappia qualcosa.</p>
+<p>Il punto di svolta è passare a un linguaggio in cui l'autoapplicazione forzata non è un hack ma una struttura di controllo legittima. In Scheme:</p>
+<div class="highlight"><pre><span></span><span class="p">(</span><span class="k">define</span><span class="w"> </span><span class="nv">compute</span>
+<span class="w">  </span><span class="p">(</span><span class="k">lambda</span><span class="w"> </span><span class="p">(</span><span class="nf">x</span><span class="p">)</span>
+<span class="w">    </span><span class="p">((</span><span class="k">lambda</span><span class="w"> </span><span class="p">(</span><span class="nf">resolve</span><span class="p">)</span>
+<span class="w">       </span><span class="p">(</span><span class="nf">resolve</span>
+<span class="w">         </span><span class="p">(</span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nf">base?</span><span class="w"> </span><span class="nv">x</span><span class="p">)</span>
+<span class="w">             </span><span class="nv">x</span>
+<span class="w">             </span><span class="p">(</span><span class="k">lambda</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">(</span><span class="nf">compute</span><span class="w"> </span><span class="p">(</span><span class="nf">transform</span><span class="w"> </span><span class="nv">x</span><span class="p">))))))</span>
+<span class="w">     </span><span class="p">(</span><span class="k">lambda</span><span class="w"> </span><span class="p">(</span><span class="nf">f</span><span class="p">)</span>
+<span class="w">       </span><span class="p">(</span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nb">procedure?</span><span class="w"> </span><span class="nv">f</span><span class="p">)</span><span class="w"> </span><span class="p">(</span><span class="nf">f</span><span class="p">)</span><span class="w"> </span><span class="nv">f</span><span class="p">)))))</span>
+</pre></div>
+<p>La struttura è identica a quella Python, ma qui ogni <code>resolve</code> è una tail call, e Scheme fa TCO. E lo stack rimane costante indipendentemente dalla profondità della ricorsione. Ma la cosa più importante è che questa struttura può essere estratta in una macro:</p>
+<div class="highlight"><pre><span></span><span class="p">(</span><span class="k">define-syntax</span><span class="w"> </span><span class="nv">autoapply</span>
+<span class="w">  </span><span class="p">(</span><span class="k">syntax-rules</span><span class="w"> </span><span class="p">()</span>
+<span class="w">    </span><span class="p">((</span><span class="nf">autoapply</span><span class="w"> </span><span class="nv">condition</span><span class="w"> </span><span class="nv">base-case</span><span class="w"> </span><span class="nv">recursive-case</span><span class="p">)</span>
+<span class="w">     </span><span class="p">((</span><span class="k">lambda</span><span class="w"> </span><span class="p">(</span><span class="nf">resolve</span><span class="p">)</span>
+<span class="w">        </span><span class="p">(</span><span class="nf">resolve</span><span class="w"> </span><span class="p">(</span><span class="k">if</span><span class="w"> </span><span class="nv">condition</span><span class="w"> </span><span class="nv">base-case</span><span class="w"> </span><span class="p">(</span><span class="k">lambda</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="nv">recursive-case</span><span class="p">))))</span>
+<span class="w">      </span><span class="p">(</span><span class="k">lambda</span><span class="w"> </span><span class="p">(</span><span class="nf">f</span><span class="p">)</span><span class="w"> </span><span class="p">(</span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nb">procedure?</span><span class="w"> </span><span class="nv">f</span><span class="p">)</span><span class="w"> </span><span class="p">(</span><span class="nf">f</span><span class="p">)</span><span class="w"> </span><span class="nv">f</span><span class="p">))))))</span>
+
+<span class="p">(</span><span class="k">define</span><span class="w"> </span><span class="nv">compute</span>
+<span class="w">  </span><span class="p">(</span><span class="k">lambda</span><span class="w"> </span><span class="p">(</span><span class="nf">x</span><span class="p">)</span>
+<span class="w">    </span><span class="p">(</span><span class="nf">autoapply</span><span class="w"> </span><span class="p">(</span><span class="nf">base?</span><span class="w"> </span><span class="nv">x</span><span class="p">)</span><span class="w"> </span><span class="nv">x</span><span class="w"> </span><span class="p">(</span><span class="nf">compute</span><span class="w"> </span><span class="p">(</span><span class="nf">transform</span><span class="w"> </span><span class="nv">x</span><span class="p">)))))</span>
+</pre></div>
+<p><strong>Adesso il codice dichiara l'intenzione: "questo è trampolinato".</strong> </p>
+<p>Non lo implica attraverso lambda annidate che si devono decifrare... lo dice esplicitamente, e la macro si occupa di costruire la struttura sottostante. Il compilatore sa cosa sta guardando e può ottimizzarlo di conseguenza.</p>
+<p>Si può andare ancora più lontano:</p>
+<div class="highlight"><pre><span></span><span class="p">(</span><span class="k">define-syntax</span><span class="w"> </span><span class="nv">define-trampolined</span>
+<span class="w">  </span><span class="p">(</span><span class="k">syntax-rules</span><span class="w"> </span><span class="p">()</span>
+<span class="w">    </span><span class="p">((</span><span class="nf">define-trampolined</span><span class="w"> </span><span class="p">(</span><span class="nf">name</span><span class="w"> </span><span class="nv">args</span><span class="w"> </span><span class="o">...</span><span class="p">)</span>
+<span class="w">       </span><span class="nv">body</span><span class="w"> </span><span class="o">...</span><span class="p">)</span>
+<span class="w">     </span><span class="p">(</span><span class="k">define</span><span class="w"> </span><span class="p">(</span><span class="nf">name</span><span class="w"> </span><span class="nv">args</span><span class="w"> </span><span class="o">...</span><span class="p">)</span>
+<span class="w">       </span><span class="p">((</span><span class="k">lambda</span><span class="w"> </span><span class="p">(</span><span class="nf">resolve</span><span class="p">)</span>
+<span class="w">          </span><span class="p">(</span><span class="nf">resolve</span><span class="w"> </span><span class="nv">body</span><span class="w"> </span><span class="o">...</span><span class="p">))</span>
+<span class="w">        </span><span class="p">(</span><span class="k">lambda</span><span class="w"> </span><span class="p">(</span><span class="nf">f</span><span class="p">)</span>
+<span class="w">          </span><span class="p">(</span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nb">procedure?</span><span class="w"> </span><span class="nv">f</span><span class="p">)</span><span class="w"> </span><span class="p">(</span><span class="nf">f</span><span class="p">)</span><span class="w"> </span><span class="nv">f</span><span class="p">)))))))</span>
+
+<span class="p">(</span><span class="nf">define-trampolined</span><span class="w"> </span><span class="p">(</span><span class="nf">compute</span><span class="w"> </span><span class="nv">x</span><span class="p">)</span>
+<span class="w">  </span><span class="p">(</span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nf">base?</span><span class="w"> </span><span class="nv">x</span><span class="p">)</span>
+<span class="w">      </span><span class="nv">x</span>
+<span class="w">      </span><span class="p">(</span><span class="k">lambda</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">(</span><span class="nf">compute</span><span class="w"> </span><span class="p">(</span><span class="nf">transform</span><span class="w"> </span><span class="nv">x</span><span class="p">)))))</span>
+</pre></div>
+<p>Scrivi codice ricorsivo normale, dichiari che è trampolinato e il resto è automatico. E da lì la combinazione con le continuazioni reali diventa ovvia:</p>
+<div class="highlight"><pre><span></span><span class="p">(</span><span class="k">define</span><span class="w"> </span><span class="nv">compute</span>
+<span class="w">  </span><span class="p">(</span><span class="k">lambda</span><span class="w"> </span><span class="p">(</span><span class="nf">x</span><span class="p">)</span>
+<span class="w">    </span><span class="p">(</span><span class="nb">call/cc</span>
+<span class="w">      </span><span class="p">(</span><span class="k">lambda</span><span class="w"> </span><span class="p">(</span><span class="nf">escape</span><span class="p">)</span>
+<span class="w">        </span><span class="p">((</span><span class="k">lambda</span><span class="w"> </span><span class="p">(</span><span class="nf">resolve</span><span class="p">)</span>
+<span class="w">           </span><span class="p">(</span><span class="nf">resolve</span><span class="w"> </span><span class="p">(</span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nf">base?</span><span class="w"> </span><span class="nv">x</span><span class="p">)</span><span class="w"> </span><span class="nv">x</span><span class="w"> </span><span class="p">(</span><span class="k">lambda</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">(</span><span class="nf">compute</span><span class="w"> </span><span class="p">(</span><span class="nf">transform</span><span class="w"> </span><span class="nv">x</span><span class="p">))))))</span>
+<span class="w">         </span><span class="p">(</span><span class="k">lambda</span><span class="w"> </span><span class="p">(</span><span class="nf">f</span><span class="p">)</span><span class="w"> </span><span class="p">(</span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nb">procedure?</span><span class="w"> </span><span class="nv">f</span><span class="p">)</span><span class="w"> </span><span class="p">(</span><span class="nf">f</span><span class="p">)</span><span class="w"> </span><span class="nv">f</span><span class="p">)))))))</span>
+</pre></div>
+<p>Ora il trampolining è una continuazione vera e si può catturare il punto di uscita e saltarci da qualsiasi punto della computazione (il tutto con lazy streams):</p>
+<div class="highlight"><pre><span></span><span class="p">(</span><span class="k">define</span><span class="w"> </span><span class="nv">lazy-sequence</span>
+<span class="w">  </span><span class="p">(</span><span class="k">lambda</span><span class="w"> </span><span class="p">(</span><span class="nf">n</span><span class="p">)</span>
+<span class="w">    </span><span class="p">(</span><span class="nf">autoapply</span>
+<span class="w">      </span><span class="p">(</span><span class="nb">&gt;</span><span class="w"> </span><span class="nv">n</span><span class="w"> </span><span class="nv">limit</span><span class="p">)</span>
+<span class="w">      </span><span class="p">(</span><span class="nb">cons</span><span class="w"> </span><span class="nv">n</span><span class="w"> </span><span class="p">(</span><span class="k">lambda</span><span class="w"> </span><span class="p">()</span><span class="w"> </span><span class="p">(</span><span class="nf">lazy-sequence</span><span class="w"> </span><span class="p">(</span><span class="nb">+</span><span class="w"> </span><span class="nv">n</span><span class="w"> </span><span class="mi">1</span><span class="p">)))))))</span>
+</pre></div>
+<p>Un compilatore Lisp che vede <code>autoapply</code> o <code>define-trampolined</code> può portarlo in bytecode senza indirezioni:</p>
+<div class="highlight"><pre><span></span>JUMP_IF condition RESOLVE
+PUSH_THUNK recursive
+JMP APPLY
+RESOLVE:
+  PUSH base
+APPLY:
+  CALL resolve
+</pre></div>
+<p>E funziona!</p>
+<hr/>
+<h2 id="e-quindi">E quindi?</h2>
+<p>Se avete letto fino a qui forse vi siete divertiti, abbiamo usato un difetto del sistema dei tipi di Python come meccanismo architetturale, di solito la gente incontra quel <code>TypeError</code> aggiunge un <code>isinstance</code> e va avanti ma non sempre un errore, o meglio un errore a volte è ispirazione! E a me ha ispirato che la sovrapposizione che sembra un bug è in realtà la stessa sovrapposizione che rende potente la lazy evaluation perché un valore che non è ancora collassato è indistinguibile da una computazione che non è ancora terminata. Ovviamente è qualcosa di già visto, il <strong>trampoline</strong> come pattern è vecchissimo, la <strong>lazy evaluation strutturale</strong> con thunk espliciti è Haskell, e la <strong>continuation-passing style</strong> con autoapplicazione è studiata nella teoria dei linguaggi. In ogni caso io mi sono divertito a ideare la Schrödinger's recursion, spero anche voi a leggerla. Avete capito cosa significa KE?</p>
+<hr/>
+<p>Il testo non è finito, c'è parecchio ancora da scrivere, appena avrò un po' di tempo in pausa pranzo lo finirò... Arriveremo a vedere come forse python, se supportasse l'homoiconicity diventerebbe uno schifo ma anche potentissimo, infatti vorrei proporre due versioni di Python, una standard e una <strong>KE</strong> ma ci devo lavorare. Però l'idea a cui si può arrivare è che si potrebe avere un decorator che riceve codice imperativo e genera la versione funzionale equivalente, o viceversa (Davvero? Ci sto pensando per questo il testo non è finito):</p>
+<div class="highlight"><pre><span></span><span class="nd">@generate_variants</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">fibonacci_iterative</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+    <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span>
+    <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+        <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">b</span><span class="p">,</span> <span class="n">a</span> <span class="o">+</span> <span class="n">b</span>
+    <span class="k">return</span> <span class="n">b</span>
+</pre></div>
+<p>Ora se Python KE esistesse il decorator riconoscerebbe il pattern iterativo con due accumulatori e genererebbe automaticamente:</p>
+<ul>
+<li>Una versione ricorsiva con memoization</li>
+<li>Una con matrix exponentiation per n molto grandi</li>
+<li>Una numpy per calcolare array di valori fibonacci</li>
+<li>Una parallela per calcoli batch</li>
+<li>...</li>
+</ul>
+<p>Tutte partendo dalla stessa definizione iterativa, con il decorator che sceglie automaticamente la versione ottimale in base agli argomenti, ma per farlo Python dovrebbe gestire il codice in modo che possa essere struttura dati prima ancora di essere compilato, come in Lisp... avrebbe bisogno di un sistema di macro con accesso garantito all'AST al momento della definizione, non recuperato con <code>getsource()</code> e di un quote/unquote syntax per generare codice in modo sicuro e componibile. In Lisp, il quoting consente di costruire strutture di codice come dati ordinari, con interpolazione di valori in punti specifici. E poi il codice non dovrebbe essere compilato finché la macro non ha deciso cosa farci.</p>
+<h2 id="arrivederci-e-che-la-forchetta-sia-con-te">Arrivederci e che la forchetta sia con te</h2>
+<p>Il limite a 42 è la risposta alla vita, all'universo e a tutto quanto ma è anche, più concretamente, la risposta alla domanda: <strong>Quanto possiamo simulare la comprensione del compilatore prima che la simulazione diventi troppo costosa da mantenere?</strong> La risposta è quarantadue rimbalzi. Poi conviene usare Racket. Lunga vita e rigatoni alla matriciana 🖖</p>
+        </article>
+        
+        <footer>Generato il 11/06/2026 12:50:20 — <a href="https://github.com/FabioFGBuono/Schrodinger-Recursion" target="_blank" rel="noopener noreferrer">Schrodinger-Recursion su GitHub</a></footer>
+    </div>
+
+    <!-- Toggle button -->
+    <button id="theme-toggle"
+            aria-label="Cambia tema"
+            title="Tema GitHub">&#x25D1;</button>
+
+    <!-- Script toggle: il button esiste già qui, nessun DOMContentLoaded necessario -->
+    <script>(function(){
+  var KEY    = 'gh-readme-theme';
+  var themes = ['github','custom'];
+  var icons  = {github:'\u25D1', custom:'\u2736'};
+  var labels = {github:'Tema GitHub', custom:'Tema Custom'};
+
+  function applyTheme(t) {
+    document.documentElement.className = 'theme-' + t;
+    document.body.classList.toggle('diag-accent', t === 'custom');
+    var hero = document.getElementById('hero-avatar');
+    if (hero) hero.style.display = (t === 'custom') ? 'flex' : 'none';
+    var btn  = document.getElementById('theme-toggle');
+    if (btn) { btn.textContent = icons[t]; btn.title = labels[t]; }
+  }
+
+  var saved = localStorage.getItem(KEY) || 'github';
+  applyTheme(saved);
+
+  var btn = document.getElementById('theme-toggle');
+  if (btn) {
+    btn.addEventListener('click', function() {
+      var cur  = document.documentElement.className.replace('theme-', '');
+      var next = themes[(themes.indexOf(cur) + 1) % themes.length];
+      localStorage.setItem(KEY, next);
+      applyTheme(next);
+    });
+  }
+})();</script>
+</body>
+</html>

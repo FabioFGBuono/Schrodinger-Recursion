@@ -1,0 +1,13 @@
+{
+  "repository": "Schrodinger-Recursion",
+  "url": "https://github.com/FabioFGBuono/Schrodinger-Recursion",
+  "description": "A compact, educational Lisp interpreter in Python that demonstrates the Schrodinger Recursion pattern",
+  "stars": 0,
+  "language": null,
+  "topics": [],
+  "created": "2026-06-08T10:28:25+00:00",
+  "updated": "2026-06-08T12:23:18+00:00",
+  "generated": "2026-06-11T12:50:21.031630",
+  "theme": "dual",
+  "local_path": "github_repos\\Schrodinger-Recursion"
+}
